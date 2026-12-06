@@ -14,7 +14,7 @@ okf_version: 0.1
 
 ```
 D:\Projects\image-scoring              # hub (meta)
-D:\Projects\image-scoring-gallery
+D:\Projects\synth-photo-gallery
 D:\Projects\image-scoring-mobile
 D:\Projects\image-scoring-model
 D:\Projects\image-scoring-skills

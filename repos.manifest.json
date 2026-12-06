@@ -34,8 +34,8 @@
     },
     {
       "id": "gallery",
-      "dir": "image-scoring-gallery",
-      "path": "D:\\Projects\\image-scoring-gallery",
+      "dir": "synth-photo-gallery",
+      "path": "D:\\Projects\\synth-photo-gallery",
       "github": "synthet/synth-photo-gallery",
       "clone": {
         "https": "https://github.com/synthet/synth-photo-gallery.git",
