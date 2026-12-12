@@ -1,5 +1,5 @@
 {
-  "_comment": "Multi-root workspace MCP. Open image-scoring.code-workspace. Copy to mcp.json (gitignored). Build image-scoring-pipeline and image-scoring-gallery mcp-server packages before enabling is-be-mcp / is-ui-mcp.",
+  "_comment": "Multi-root workspace MCP. Open image-scoring.code-workspace. Copy to mcp.json (gitignored). Build image-scoring-pipeline and synth-photo-gallery mcp-server packages before enabling is-be-mcp / is-ui-mcp.",
   "mcpServers": {
     "jev-rw-systemone": {
       "_comment": "TypeSafe Jev / System One — paid API; set JEV_TOKEN in jev-mcp/.env",
@@ -51,12 +51,12 @@
       "approval_note": "execute can run gallery actions; ipc.* and live.* need the gallery app running.",
       "command": "node",
       "args": ["mcp-server/dist/driftara.js"],
-      "cwd": "${workspaceFolder:image-scoring-gallery}"
+      "cwd": "${workspaceFolder:synth-photo-gallery}"
     },
     "is-ui-mcp": {
       "command": "node",
       "args": ["mcp-server/dist/compactIndex.js"],
-      "cwd": "${workspaceFolder:image-scoring-gallery}"
+      "cwd": "${workspaceFolder:synth-photo-gallery}"
     },
     "is-be-live": {
       "_comment": "Optional — WebUI running only",
