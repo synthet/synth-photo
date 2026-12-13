@@ -18,7 +18,7 @@ Source: [ncoevoet/facet](https://github.com/ncoevoet/facet) at `332792c79d4d7aa2
 - [Area D: Faces, people and grouping persistence](area-d-faces.md) — Person carry-over across rescans, NULL-not-neutral signals, prevalence-weighted thresholds and pose gates.
 - [Area E: Scan pipeline, performance and VRAM](area-e-scan-performance.md) — Persistent exiftool, VRAM profiles and pass packing, memory budgets, decode-once and parity benchmarking.
 - [Area F: Data layer, search and interop](area-f-data-interop.md) — XMP safety, keyword ownership, missing-file states, edit clocks, cache revisions and the Lightroom applier.
-- [Area G: MCP agent layer and gallery UX](area-g-agent-ux.md) — Confirm nonces bound to target sets, expected counts, origin gates, change notices, activity journal and undo.
+- [Area G: MCP agent layer and gallery UX](area-g-agent-ux.md) — Agent cull apply, result envelopes, untrusted-text notes, change notices, activity journal and undo.
 - [Area H: Engineering practice and agent workflow](area-h-engineering.md) — Golden scoring gates with measured tolerances, contract generation, licence registry, ratchets and spec discipline.
 - [Area I: Tagging, captions, moments and search](area-i-tagging-search.md) — Set-independent tag acceptance, filtered pgvector search exactness, hybrid retrieval, encoder selection, temporal label smoothing and API speed proofs.
 
@@ -26,4 +26,4 @@ Source: [ncoevoet/facet](https://github.com/ncoevoet/facet) at `332792c79d4d7aa2
 
 Three targeted agents read each initiative's requirements and owner decision register first. Only the localization report is public. The near-duplicate reports and the synthesis plan carry private lab content and are kept in a private note.
 
-- [Pass 2: localization rollout](dig2-L-localization.md) — Facet features mapped to the pipeline localization rollout requirements R1-R7: route staleness, salient-mask clipping check, region staleness counts, outage-safe runs, black-frame guard, compare-and-set run writes.
+- [Pass 2: localization rollout](dig2-L-localization.md) — Facet features mapped to the pipeline localization rollout requirements R1-R7: route staleness, region staleness counts, outage-safe runs, black-frame guard, compare-and-set run writes.

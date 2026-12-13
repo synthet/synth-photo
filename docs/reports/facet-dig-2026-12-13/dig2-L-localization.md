@@ -1,7 +1,7 @@
 ---
 type: Report
 title: "Facet dig, Pass 2: localization rollout"
-description: "Facet features mapped to the pipeline localization rollout requirements R1-R7: route staleness, salient-mask clipping check, region staleness counts, outage-safe runs, black-frame guard, compare-and-set run writes."
+description: "Facet features mapped to the pipeline localization rollout requirements R1-R7: route staleness, region staleness counts, outage-safe runs, black-frame guard, compare-and-set run writes."
 resource: reports/facet-dig-2026-12-13/dig2-L-localization.md
 tags: [localization, regions, facet]
 timestamp: 2026-12-13T00:00:00Z
@@ -46,7 +46,7 @@ The items below therefore target R1 beyond the bird cohort, Phase D routing chan
   "conflicts": "none"
  },
  {
-  "title": "Prompt-free salient mask as a clipping check for medium and small boxes (hypothesis)",
+  "title": "Prompt-free salient mask as a clipping check for medium and small boxes (rejected: #715 decision)",
   "area": "box refinement (F6)",
   "facet_ref": "models/saliency_scorer.py:47-88,111-121,234-313@332792c; api/subject_bbox.py:13-42@332792c",
   "how": "BiRefNet runs at 1024 px with a sigmoid threshold of 0.3. The box comes from the first and last non-empty column and row, with a minimum of 50 px, and an area above 0.9 means no subject. It costs about 2.4 GiB of activations per image, and the batch size is derived from free VRAM. Our adaptation: mask the detector box padded by 0.5 per side, and keep the components that touch the box. Union the box with the mask box only when the mask crosses a box edge without reaching the crop border. Refuse otherwise, with a reason code.",
@@ -54,12 +54,12 @@ The items below therefore target R1 beyond the bird cohort, Phase D routing chan
   "our_owner": "pipeline",
   "our_state": "partial",
   "our_evidence": "docs/planning/models/subject-evidence-model-roles.md (Subject mask) already specifies edge-touch flags for cut-off subjects, with U2-Net-p or a box-prompted SAM as candidates. The pipeline only re-runs YOLO on padded small COCO boxes (localization_cascade.py:54-60,85-91). The 390 #694 labels hold 62 medium or small poor_crop.",
-  "disposition": "adapt",
+  "disposition": "reject (conflicts with the #715 decision, 2026-11-13)",
   "effort": "M",
   "licence_note": "code MIT; facet lists the BiRefNet weights as MIT, which needs checking on HF; loads with trust_remote_code=True, so pin the revision",
-  "risk": "#715 is closed and the reason was not read here: check it first. The salient object may be a branch or a second bird. fp16 on CPU is 45x slower (:161-182).",
+  "risk": "Not proposed. #715, the same idea, was decided not adopted on 2026-11-13 (decision C: mask acceptance is owned by the v2 decider's mask checks) and closed as not planned. The salient object may also be a branch or a second bird. fp16 on CPU is 45x slower (:161-182).",
   "serves": "F6, reassess-D6, masks as a region type",
-  "conflicts": "none if judged by a consumer benchmark, not a framing gate (reassess-D6)"
+  "conflicts": "#715 decision C (2026-11-13): not adopted"
  },
  {
   "title": "Stale-version counts for regions (applies 'Thumbnail render-version stamp')",
