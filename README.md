@@ -54,7 +54,7 @@ Gallery API port discovery and skills MCP expect **backend as a sibling** unless
 
 ## Cursor / agents
 
-Agent scaffold from **[synthet-code-framework](https://github.com/synthet/synthet-code-framework)** (`.\scripts\framework-adopt.ps1`). Evidence wiki: **[synthet-llm-wiki](https://github.com/synthet/synthet-llm-wiki)** in the workspace.
+Agent scaffold from **[synth-agent-framework](https://github.com/synthet/synth-agent-framework)** (`.\scripts\framework-adopt.ps1`). Evidence wiki: **[synth-agent-wiki](https://github.com/synthet/synth-agent-wiki)** in the workspace.
 
 - **[AGENTS.md](AGENTS.md)** — umbrella scope vs sibling repos.
 - **[docs/FRAMEWORK_AND_WIKI.md](docs/FRAMEWORK_AND_WIKI.md)** — framework fork policy + `llmwiki-ro-core`.
