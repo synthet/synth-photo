@@ -108,8 +108,8 @@
   "infrastructure": [
     {
       "id": "llm-wiki",
-      "dir": "synthet-llm-wiki",
-      "path": "D:\\Projects\\synthet-llm-wiki",
+      "dir": "synth-agent-wiki",
+      "path": "D:\\Projects\\synth-agent-wiki",
       "github": "synthet/synth-agent-wiki",
       "role": "knowledge",
       "description": "Evidence-bound LLM Wiki — llmwiki-ro-core MCP; in default workspace.",

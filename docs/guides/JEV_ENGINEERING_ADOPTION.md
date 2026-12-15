@@ -66,9 +66,9 @@ Coding agents are a loop; **leverage is what the harness feeds each turn**. Jev 
 To query the note via `llmwiki-ro-core` with citations:
 
 ```bash
-llmwiki --root "D:\Projects\synthet-llm-wiki" ingest "D:\Projects\image-scoring\docs\raw\Jev-Engineering-for-Coding-Agents.pdf" --title "Jev Engineering for Coding Agents (working note)"
-llmwiki --root "D:\Projects\synthet-llm-wiki" validate
-llmwiki --root "D:\Projects\synthet-llm-wiki" render
+llmwiki --root "D:\Projects\synth-agent-wiki" ingest "D:\Projects\image-scoring\docs\raw\Jev-Engineering-for-Coding-Agents.pdf" --title "Jev Engineering for Coding Agents (working note)"
+llmwiki --root "D:\Projects\synth-agent-wiki" validate
+llmwiki --root "D:\Projects\synth-agent-wiki" render
 ```
 
 Then human-review promoted claims per wiki workflow (`docs/mcp-and-editors.md` in synthet-llm-wiki).

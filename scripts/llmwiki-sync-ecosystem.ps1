@@ -4,7 +4,7 @@
   Ingest Image Scoring OKF bundle into synthet-llm-wiki and re-render pages.
 #>
 param(
-    [string]$LlmWikiRoot = "D:\Projects\synthet-llm-wiki"
+    [string]$LlmWikiRoot = "D:\Projects\synth-agent-wiki"
 )
 
 $ErrorActionPreference = "Stop"
