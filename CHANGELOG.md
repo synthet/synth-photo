@@ -8,6 +8,7 @@ All notable changes to the image-scoring hub are recorded here. The format follo
 
 ### Changed
 
+- The workspace file, `repos.manifest.json` and `docs/LAYOUT.md` use the folder name `synth-photo-lab` (was `image-scoring-skills`).
 - The workspace file and `repos.manifest.json` use the new folder names `synth-photo-design` (was `image-scoring-ui`) and `synth-agent-framework` (was `synthet-code-framework`); so does `scripts/framework-adopt.ps1`.
 
 ### Added
