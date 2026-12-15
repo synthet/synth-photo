@@ -6,6 +6,8 @@ Format: `- YYYY-MM-DD: <verb> — <details and paths>` (verbs: `created`, `updat
 
 ## 2026-12
 
+- 2026-12-14: created — reports/remote-gpu-experiments-2026-12-13/INDEX.md: Experiment 1 of the remote GPU queue (empty_cache cost, memory after unload, per-model profiles); indexed in reports/INDEX.md.
+
 - 2026-12-13: created — reports/facet-dig-2026-12-13/dig2-L-localization.md (facet pass 2, localization rollout). The pass-2 synthesis and near-duplicate reports are private.
 
 - 2026-12-13: created — planning/facet-adoption-2026-12-13.md and reports/facet-dig-2026-12-13/ (INDEX + nine area reports): read-only study of ncoevoet/facet at 332792c, defects it exposed in our code, ranked adopt candidates, lessons and a licence register; indexed in planning/INDEX.md and reports/INDEX.md.
