@@ -21,8 +21,8 @@
     },
     {
       "id": "pipeline",
-      "dir": "image-scoring-pipeline",
-      "path": "D:\\Projects\\image-scoring-pipeline",
+      "dir": "synth-photo-engine",
+      "path": "D:\\Projects\\synth-photo-engine",
       "github": "synthet/synth-photo-engine",
       "clone": {
         "https": "https://github.com/synthet/synth-photo-engine.git",
