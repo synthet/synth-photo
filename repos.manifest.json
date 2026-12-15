@@ -73,8 +73,8 @@
     },
     {
       "id": "ui",
-      "dir": "image-scoring-ui",
-      "path": "D:\\Projects\\image-scoring-ui",
+      "dir": "synth-photo-design",
+      "path": "D:\\Projects\\synth-photo-design",
       "github": "synthet/synth-photo-design",
       "clone": {
         "https": "https://github.com/synthet/synth-photo-design.git",
@@ -120,8 +120,8 @@
     },
     {
       "id": "code-framework",
-      "dir": "synthet-code-framework",
-      "path": "D:\\Projects\\synthet-code-framework",
+      "dir": "synth-agent-framework",
+      "path": "D:\\Projects\\synth-agent-framework",
       "github": "synthet/synth-agent-framework",
       "role": "upstream",
       "description": "Generic agent scaffold; hub refreshed via scripts/framework-adopt.ps1."
