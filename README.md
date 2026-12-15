@@ -1,18 +1,18 @@
 # Synth Photo — meta workspace
 
-Umbrella hub for the **Vexlum Scoring** ecosystem: sibling git repos under one parent folder (`D:\Projects` on this machine). This repo does not ship application runtime code; it holds the **multi-root Cursor/VS Code workspace**, a **repo manifest**, and **cross-repo scripts**.
+Umbrella hub for the **Synth Photo** ecosystem: sibling git repos cloned under one parent folder. This repo does not ship application runtime code; it holds the **multi-root Cursor/VS Code workspace**, a **repo manifest**, and **cross-repo scripts**.
 
 ## Repositories
 
 | Folder | GitHub | Role |
 |--------|--------|------|
-| **image-scoring** (here) | [synthet/image-scoring](https://github.com/synthet/image-scoring) | Meta hub |
-| **image-scoring-pipeline** | [synthet/image-scoring-pipeline](https://github.com/synthet/image-scoring-pipeline) | Vexlum Scoring — pipeline, WebUI, Postgres, MCP `is-be-*` |
-| **image-scoring-gallery** | [synthet/image-scoring-gallery](https://github.com/synthet/image-scoring-gallery) | Driftara Gallery — Electron app, MCP `is-ui-*` |
-| **image-scoring-mobile** | [synthet/image-scoring-mobile](https://github.com/synthet/image-scoring-mobile) | Mobile Labeler — Expo / React Native offline-first human labeling app |
-| **image-scoring-model** | [synthet/image-scoring-model](https://github.com/synthet/image-scoring-model) | `eye-quality` — eye pose / focus scoring |
-| **image-scoring-ui** | [synthet/image-scoring-ui](https://github.com/synthet/image-scoring-ui) | `@synthet/synth-photo-design` tokens |
-| **image-scoring-skills** | [synthet/image-scoring-skills](https://github.com/synthet/image-scoring-skills) | Editorial / carousel prompts + optional DB MCP |
+| **synth-photo** (here) | [synthet/synth-photo](https://github.com/synthet/synth-photo) | Meta hub |
+| **synth-photo-engine** | [synthet/synth-photo-engine](https://github.com/synthet/synth-photo-engine) | Scoring pipeline, WebUI, Postgres, MCP `is-be-*` |
+| **synth-photo-gallery** | [synthet/synth-photo-gallery](https://github.com/synthet/synth-photo-gallery) | Desktop gallery — Electron app, MCP `is-ui-*` |
+| **synth-photo-labeler** | [synthet/synth-photo-labeler](https://github.com/synthet/synth-photo-labeler) | Mobile Labeler — Expo / React Native offline-first human labeling app |
+| **synth-photo-vision** | [synthet/synth-photo-vision](https://github.com/synthet/synth-photo-vision) | `eye-quality` — eye pose / focus scoring |
+| **synth-photo-design** | [synthet/synth-photo-design](https://github.com/synthet/synth-photo-design) | `@synthet/synth-photo-design` tokens |
+| **synth-photo-lab** | private | Editorial / carousel prompts + optional DB MCP |
 | **kestrel** | local only | Kestrel — wildlife burst culling (Python scorer and desktop review) |
 
 Machine-readable list: [`repos.manifest.json`](repos.manifest.json). Architecture notes: [`docs/ECOSYSTEM.md`](docs/ECOSYSTEM.md).
@@ -20,9 +20,9 @@ Machine-readable list: [`repos.manifest.json`](repos.manifest.json). Architectur
 ## Clone (hub only)
 
 ```bash
-git clone https://github.com/synthet/image-scoring.git
+git clone https://github.com/synthet/synth-photo.git
 # or
-git clone git@github.com:synthet/image-scoring.git image-scoring
+git clone git@github.com:synthet/synth-photo.git synth-photo
 ```
 
 Sibling app repos: `.\scripts\clone-siblings.ps1` (see [`repos.manifest.json`](repos.manifest.json)).
@@ -54,7 +54,7 @@ Gallery API port discovery and skills MCP expect **backend as a sibling** unless
 
 ## Cursor / agents
 
-Agent scaffold from **[synthet-code-framework](https://github.com/synthet/synthet-code-framework)** (`.\scripts\framework-adopt.ps1`). Evidence wiki: **[synthet-llm-wiki](https://github.com/synthet/synthet-llm-wiki)** in the workspace.
+Agent scaffold from **[synth-agent-framework](https://github.com/synthet/synth-agent-framework)** (`.\scripts\framework-adopt.ps1`). Evidence wiki: **[synth-agent-wiki](https://github.com/synthet/synth-agent-wiki)** in the workspace.
 
 - **[AGENTS.md](AGENTS.md)** — umbrella scope vs sibling repos.
 - **[docs/FRAMEWORK_AND_WIKI.md](docs/FRAMEWORK_AND_WIKI.md)** — framework fork policy + `llmwiki-ro-core`.
@@ -62,4 +62,4 @@ Agent scaffold from **[synthet-code-framework](https://github.com/synthet/synthe
 - **LLM Wiki OKF bundle** — `synthet-llm-wiki/docs/ecosystems/image-scoring/`; sync: `.\scripts\llmwiki-sync-ecosystem.ps1` ([`docs/llm-wiki/README.md`](docs/llm-wiki/README.md)).
 - **[`.cursor/README.md`](.cursor/README.md)** — multi-root MCP (`mcp.example.json`).
 
-Canonical product docs stay in **image-scoring-pipeline** and **image-scoring-gallery**; do not duplicate long setup guides here.
+Canonical product docs stay in **synth-photo-engine** and **synth-photo-gallery**; do not duplicate long setup guides here.

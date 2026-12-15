@@ -6,14 +6,14 @@
       "type": "http"
     },
     "vexlum": {
-      "_comment": "Pipeline search/resolve/execute entry point (image-scoring-pipeline docs/technical/VEXLUM_MCP.md). Build first: cd image-scoring-pipeline/mcp-server && npm ci && npm run build.",
+      "_comment": "Pipeline search/resolve/execute entry point (synth-photo-engine docs/technical/VEXLUM_MCP.md). Build first: cd synth-photo-engine/mcp-server && npm ci && npm run build.",
       "side_effects": "write-capable",
       "approval_required": true,
       "approval_note": "execute can run pipeline actions; destructive ones also need VEXLUM_ALLOW_ELEVATED=1 on this entry.",
       "type": "stdio",
       "command": "node",
       "args": [
-        "${IMAGE_SCORING_PIPELINE_DIR:-../image-scoring-pipeline}/mcp-server/dist/vexlum.js"
+        "${IMAGE_SCORING_PIPELINE_DIR:-../synth-photo-engine}/mcp-server/dist/vexlum.js"
       ]
     },
     "driftara": {
