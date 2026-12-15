@@ -17,7 +17,7 @@ D:\Projects\image-scoring              # hub (meta)
 D:\Projects\synth-photo-gallery
 D:\Projects\image-scoring-mobile
 D:\Projects\image-scoring-model
-D:\Projects\image-scoring-skills
+D:\Projects\synth-photo-lab
 D:\Projects\image-scoring-ui
 D:\Projects\image-scoring-pipeline
 D:\Projects\kestrel                   # local instrument (no GitHub remote)
