@@ -4,7 +4,7 @@
   Re-merge synthet-code-framework agent scaffolding into the hub (--adopt).
 #>
 param(
-    [string]$FrameworkRoot = "D:\Projects\synthet-code-framework"
+    [string]$FrameworkRoot = "D:\Projects\synth-agent-framework"
 )
 
 $ErrorActionPreference = "Stop"
