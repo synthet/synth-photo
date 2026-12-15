@@ -20,4 +20,8 @@ python scoring_regression.py check scoring_regression_examples/repeat1.json scor
 python scoring_regression.py check scoring_regression_examples/repeat1.json scoring_regression_examples/candidate.json tolerances.json
 ```
 
+In Windows PowerShell 5.1, `>` writes UTF-16 and the next `check` exits 2; use PowerShell 7, Git Bash, or `| Out-File -Encoding utf8 tolerances.json`.
+
+A floor of 0 demands bit-exact repeats, so set it at the metric's reporting precision.
+
 The hold-out exits 0 (parity). The candidate, with different weights, exits 1 because `eye` on `frame-1` moves by 0.08.

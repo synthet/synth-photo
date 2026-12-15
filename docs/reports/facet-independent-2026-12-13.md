@@ -20,14 +20,14 @@ The source baseline is [Facet 332792c7](https://github.com/ncoevoet/facet/tree/3
 
 | Repository | Baseline | Local work | Remaining qualification |
 |---|---|---|---|
-| synth-photo | 57fa031 | Regression CLI, tests and independent comparison | Measure model-specific tolerances on repeat runs |
+| synth-photo | 89cf4c6 | Regression CLI, tests and independent comparison | Measure model-specific tolerances on repeat runs |
 | image-scoring-pipeline | ed0535db | Sidecar ownership, missing-file safeguards, model activation, focus separation, absolute tag floors and retrieval experiment | Real sidecars, network storage, model weights and product database |
 | image-scoring-skills | (private) | Sequence protection and per-tier elimination evidence | Reviewed shoots and editorial evaluation |
 | image-scoring-ui | 3f20309 | Numeric availability and provenance presentation | Release the package through the normal process |
 | synth-photo-gallery | 013565f | Viewer evidence, consecutive-frame comparison and subject crop | Review on rotated RAW/JPEG pairs and high-DPI displays |
 | synth-photo-labeler | 32b8bc4 | Atomic capture, retry recovery, ordered event delivery and correction events | Mobile restart, interrupted network and consumer rollout |
 | synth-photo-vision | 93178f1 | Blinded pair selection and grouped preference evaluation | Independent photographer decisions |
-| image-scoring-gallery-rust | Local prototype | Keep the existing measurement harness | Repeat first-grid, scroll, IPC and memory tests before changing the shell |
+| Gallery shell prototype (unpublished) | Local only | Keep the existing measurement harness | Repeat first-grid, scroll, IPC and memory tests before changing the shell |
 
 ## Findings beyond the earlier study
 
