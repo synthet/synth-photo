@@ -1,0 +1,26 @@
+{
+  "profile": "cpu",
+  "manifest": "synthetic-corpus-1",
+  "model": "weights-a",
+  "preprocessing": "preview-v1",
+  "rows": [
+    {
+      "id": "frame-1",
+      "scores": {
+        "eye": 0.61,
+        "focus": null
+      },
+      "rating": 3,
+      "label": null
+    },
+    {
+      "id": "frame-2",
+      "scores": {
+        "eye": 0.42,
+        "focus": 0.302
+      },
+      "rating": 2,
+      "label": "bird"
+    }
+  ]
+}
