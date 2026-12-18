@@ -10,6 +10,7 @@ All notable changes to the image-scoring hub are recorded here. The format follo
 
 - The workspace file, `repos.manifest.json` and `docs/LAYOUT.md` use the folder name `synth-photo-lab` (was `image-scoring-skills`).
 - The workspace file and `repos.manifest.json` use the new folder names `synth-photo-design` (was `image-scoring-ui`) and `synth-agent-framework` (was `synthet-code-framework`); so does `scripts/framework-adopt.ps1`.
+- The workspace file, `repos.manifest.json`, the Codex config, `scripts/llmwiki-sync-ecosystem.ps1` and the wiki docs use the new wiki folder `synth-agent-wiki` (was `synthet-llm-wiki`).
 
 ### Added
 

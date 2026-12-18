@@ -53,7 +53,7 @@ Cherry-pick generic improvements from framework into app repos; never blind-merg
 
 | Item | Location | Role |
 |------|----------|------|
-| Wiki product | `D:\Projects\synthet-llm-wiki` | SQLite + reviewed claims; `llmwiki` CLI + MCP |
+| Wiki product | `D:\Projects\synth-agent-wiki` | SQLite + reviewed claims; `llmwiki` CLI + MCP |
 | MCP key | `llmwiki-ro-core` | Read/search in Cursor (copy hub `.cursor/mcp.example.json` → `.cursor/mcp.json`) |
 
 The hub workspace includes **`synthet-llm-wiki`** so `${workspaceFolder:synthet-llm-wiki}` resolves in MCP config.
@@ -69,7 +69,7 @@ The hub workspace includes **`synthet-llm-wiki`** so `${workspaceFolder:synthet-
 | Live debugging, doctor output | Repo `scripts/doctor.py` / MCP `is-be-*` / `is-ui-*` |
 
 Install wiki once per machine (`uv sync --extra dev` in `synthet-llm-wiki`). Launcher:
-`uv run --project D:\Projects\synthet-llm-wiki python scripts/run_llmwiki_mcp.py`.
+`uv run --project D:\Projects\synth-agent-wiki python scripts/run_llmwiki_mcp.py`.
 
 ## Jev engineering (coding agents)
 
