@@ -10,6 +10,7 @@ okf_version: 0.1
 
 # Ecosystem research reports
 
+- [Independent Facet comparison — 2026-12-13](facet-independent-2026-12-13.md) — a second, independent comparison with ncoevoet/facet, the unmerged local change sets it produced and the scoring regression CLI; complements the [adoption plan](../planning/facet-adoption-2026-12-13.md).
 - [Remote GPU experiments — 2026-12-13](remote-gpu-experiments-2026-12-13/INDEX.md) — Experiment 1 on an RTX 3070 runner: per-image empty_cache cost, memory after unload, per-model load time and latency.
 - [Facet dig — 2026-12-13](facet-dig-2026-12-13/INDEX.md) — nine per-area raw findings from a read-only study of ncoevoet/facet; [adoption plan](../planning/facet-adoption-2026-12-13.md).
 - [Four-step delivery and verification closeout — 2026-10-27](execution-2026-10-27/INDEX.md) — inventory publication, PR #591 resolution and CI, #694 offline tests and inherited draft-PR inventory drift.
