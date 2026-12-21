@@ -1,5 +1,5 @@
 {
-  "_comment": "Multi-root workspace MCP. Open image-scoring.code-workspace. Copy to mcp.json (gitignored). Build image-scoring-pipeline and synth-photo-gallery mcp-server packages before enabling is-be-mcp / is-ui-mcp.",
+  "_comment": "Multi-root workspace MCP. Open image-scoring.code-workspace. Copy to mcp.json (gitignored). Build synth-photo-engine and synth-photo-gallery mcp-server packages before enabling is-be-mcp / is-ui-mcp.",
   "mcpServers": {
     "jev-rw-systemone": {
       "_comment": "TypeSafe Jev / System One — paid API; set JEV_TOKEN in jev-mcp/.env",
@@ -37,12 +37,12 @@
       "approval_required": true,
       "command": "node",
       "args": ["mcp-server/dist/vexlum.js"],
-      "cwd": "${workspaceFolder:image-scoring-pipeline}"
+      "cwd": "${workspaceFolder:synth-photo-engine}"
     },
     "is-be-mcp": {
       "command": "node",
       "args": ["mcp-server/dist/compactIndex.js"],
-      "cwd": "${workspaceFolder:image-scoring-pipeline}"
+      "cwd": "${workspaceFolder:synth-photo-engine}"
     },
     "driftara": {
       "_comment": "Gallery search/resolve/execute entry point; replaces is-ui-mcp (deprecated, kept below). Destructive actions also need DRIFTARA_ALLOW_ELEVATED=1 in the gallery app's environment.",
@@ -78,8 +78,8 @@
       "_comment": "Optional fff index for backend — copy into mcpServers",
       "side_effects": "read-only",
       "command": "fff-mcp",
-      "args": ["${workspaceFolder:image-scoring-pipeline}"],
-      "cwd": "${workspaceFolder:image-scoring-pipeline}"
+      "args": ["${workspaceFolder:synth-photo-engine}"],
+      "cwd": "${workspaceFolder:synth-photo-engine}"
     }
   }
 }
