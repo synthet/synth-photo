@@ -12,12 +12,12 @@ okf_version: 0.1
 
 The **common comprehensive OKF bundle** for this ecosystem is maintained in the evidence wiki product repo, not duplicated here:
 
-**`D:\Projects\synthet-llm-wiki\docs\ecosystems\image-scoring\`**
+**`D:\Projects\synth-agent-wiki\docs\ecosystems\image-scoring\`**
 
 | Action | Command |
 |--------|---------|
 | Edit OKF pages | Edit files in that folder; run `okf_lint` in `synthet-llm-wiki` |
-| Ingest into SQLite | `cd D:\Projects\synthet-llm-wiki` → `python scripts/ingest_image_scoring_ecosystem.py` |
+| Ingest into SQLite | `cd D:\Projects\synth-agent-wiki` → `python scripts/ingest_image_scoring_ecosystem.py` |
 | From hub | `.\scripts\llmwiki-sync-ecosystem.ps1` |
 | Query (reviewed) | MCP `llmwiki-ro-core` — skill `llm-wiki` |
 
