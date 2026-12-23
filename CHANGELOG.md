@@ -8,6 +8,7 @@ All notable changes to the image-scoring hub are recorded here. The format follo
 
 ### Changed
 
+- The hub icon in `assets/` is now a camera aperture instead of the V.
 - The workspace file and the Cursor MCP example label the engine folder `synth-photo-engine` (was `image-scoring-pipeline`). Update a local `.cursor/mcp.json` copied from the example.
 - The workspace file, `repos.manifest.json` and `docs/LAYOUT.md` use the folder name `synth-photo-lab` (was `image-scoring-skills`).
 - The workspace file and `repos.manifest.json` use the new folder names `synth-photo-design` (was `image-scoring-ui`) and `synth-agent-framework` (was `synthet-code-framework`); so does `scripts/framework-adopt.ps1`.
