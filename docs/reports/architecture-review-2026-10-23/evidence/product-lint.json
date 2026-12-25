@@ -14,7 +14,7 @@
     "--mount",
     "type=bind,source=D:/Projects/image-scoring-model,target=/model,readonly",
     "--mount",
-    "type=bind,source=D:/Projects/image-scoring-skills,target=/skills,readonly",
+    "type=bind,source=D:/Projects/private-prompts,target=/skills,readonly",
     "--entrypoint",
     "python",
     "image-scoring:latest",

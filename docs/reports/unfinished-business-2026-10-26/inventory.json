@@ -6197,7 +6197,7 @@
       "repository": "skills",
       "number": 5,
       "title": "feat: automate library RAW duplicate analysis with validated local policies",
-      "url": "https://github.com/synthet/image-scoring-skills/issues/5",
+      "url": "private",
       "state": "OPEN",
       "labels": [],
       "priority": "unspecified",
@@ -6250,7 +6250,7 @@
       "state": "OPEN",
       "title": "docs: Agentic LLM judges conceptual design",
       "updatedAt": "2026-10-18T19:36:47Z",
-      "url": "https://github.com/synthet/image-scoring-skills/pull/4"
+      "url": "private"
     }
   ],
   "workspace_snapshot": [
@@ -9052,7 +9052,7 @@
     },
     {
       "id": "skills",
-      "github": "synthet/image-scoring-skills"
+      "github": "private"
     },
     {
       "id": "private-app",

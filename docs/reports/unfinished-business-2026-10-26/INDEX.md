@@ -305,7 +305,7 @@ No open GitHub issues were returned. This does not certify that all local or pla
 
 | Issue | Priority | Board stage | Stage label | Assignee | Formal parent |
 |---|---|---|---|---|---|
-| [#5 — feat: automate library RAW duplicate analysis with validated local policies](https://github.com/synthet/image-scoring-skills/issues/5) | unspecified | Not on board | None | synthet | None recorded |
+| #5 — feat: automate library RAW duplicate analysis with validated local policies (private) | unspecified | Not on board | None | synthet | None recorded |
 
 ## Private App — 0 open issues
 
@@ -317,7 +317,7 @@ No open GitHub issues were returned. This does not certify that all local or pla
 |---|---|---|---|
 | [pipeline#679 — docs(planning): sync AF focus-evidence plan with merged extraction fixes](https://github.com/synthet/image-scoring-pipeline/pull/679) | False | DIRTY | docs/af-plan-sync → master |
 | [pipeline#591 — feat(remote-gpu): keep inference out of the host process](https://github.com/synthet/image-scoring-pipeline/pull/591) | False | UNKNOWN | feat/549-decouple-gpu-inference → master |
-| [skills#4 — docs: Agentic LLM judges conceptual design](https://github.com/synthet/image-scoring-skills/pull/4) | True | UNKNOWN | cursor/agentic-llm-judges-design-5df2 → main |
+| skills#4 — docs: Agentic LLM judges conceptual design (private) | True | UNKNOWN | cursor/agentic-llm-judges-design-5df2 → main |
 
 ## Queue integrity findings
 

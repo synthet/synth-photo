@@ -30,14 +30,14 @@
     "after": "ab98fc8ebd68bcc34a6fa288372df5927b05dac4d45500ffc4538dc892d6e3c1"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/library-dedupe-cleanup-workflow.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/library-dedupe-cleanup-workflow.md",
     "before": "a5f02dec979bb4d0860d67af25701ee7c9bc6cdd09929f655313226ec7d5179e",
     "after": "0a2c5f9bfaa1f5109a1c02d5108a9eb295e8772dbbd0d154c8d4bf654558b440"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/jev-decision-layer.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/jev-decision-layer.md",
     "before": "79f784411130eed9fdd2bbc50ade738aaabbb29a3cb65111ba5ba4a04870c990",
     "after": "a18950ef254d603b345b2ebd21b00e6ea15ae6ca85e30e1c317bd0496f1a99de"
   },
@@ -138,44 +138,44 @@
     "after": "cfdfa1388e414a3ae85863fdc4b2e35ffbc4f07544a378e813a722f1eb160273"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/specs/as-built/dedupe-physical-and-application.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/specs/as-built/dedupe-physical-and-application.md",
     "before": null,
     "after": "e8f230d478bbb56eff2e7dec1e7710aa398edb6ede6255f52c66209f35639aa7"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/specs/as-built/editorial-and-color-evidence.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/specs/as-built/editorial-and-color-evidence.md",
     "before": null,
     "after": "4de0a6dbe3bf41365bb1210ef5b9929fbfa7c4157c97f83b942511db9a342a40"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/specs/as-built/INDEX.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/specs/as-built/INDEX.md",
     "before": null,
     "after": "b4216cc89a047b45d1e8fedcf8f1f20ca4fc51fbd0d6c9fdecdc5ad106576e01"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/specs/INDEX.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/specs/INDEX.md",
     "before": null,
     "after": "4561c752b263f25f6f2f152f7dffaa2295d201636960033a273f07e2a7ad265d"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/CANONICAL_SOURCES.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/CANONICAL_SOURCES.md",
     "before": "7c2b8e342de6d50b03a292e87e1c4acfd5b92fd6a3d6e8d6b8537c4314ff6000",
     "after": "c2de678893538bcc0fd1615a029449d108cd1cf13006216541042e94684a3bdc"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/README.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/README.md",
     "before": "3163f12a08c7751e14e123ce5b8116a85fdaa502718cc7559d696bc002f23d6f",
     "after": "29ab9e00c20413a227cbd402a11ce66f0d31454d020c5f1324791b6ada5486ab"
   },
   {
-    "repository": "image-scoring-skills",
-    "path": "image-scoring-skills/docs/log.md",
+    "repository": "private-prompts",
+    "path": "private-prompts/docs/log.md",
     "before": null,
     "after": "113929d2488e5f4bf48a8987d0ca9fcf4092cdee19704f242b9fb32cc6a24757"
   }

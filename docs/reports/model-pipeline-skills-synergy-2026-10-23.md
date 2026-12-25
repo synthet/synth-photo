@@ -22,7 +22,7 @@ These are the nested checkouts requested by the user, not similarly named siblin
 |---|---|---|
 | `image-scoring-model` | `20bae89a25d923c56466fb1a0421572ad291e4a0` | 2026-09-29 |
 | `image-scoring-pipeline` | `2269ef1c22481567153254988a9da11f698f5174` | 2026-10-09 |
-| `image-scoring-skills` | `0b1c6d323c5c7677576fe079bbcf10d971f3b831` | 2026-10-10 |
+| `private-prompts` | `0b1c6d323c5c7677576fe079bbcf10d971f3b831` | 2026-10-10 |
 
 ## Useful connections
 
@@ -39,7 +39,7 @@ These are the nested checkouts requested by the user, not similarly named siblin
 - The October 9 capture-date boundary defect was subsequently fixed in the inspected code using `images.registered_at`; an older rollout table still lists it as open.
 - Later wiki sessions extend beyond these checkout dates. Their plans and reported historical outcomes must not silently become current runtime facts. Quantitative benchmark summaries without a traceable evaluation remain unverified.
 
-Primary entry points: [model eye evidence](https://github.com/synthet/image-scoring-model/blob/20bae89a25d923c56466fb1a0421572ad291e4a0/docs/architecture/eye-evidence-spec.md), [pipeline handoff](https://github.com/synthet/image-scoring-pipeline/blob/2269ef1c22481567153254988a9da11f698f5174/NEXT_STEPS.md), [skills decision layer](https://github.com/synthet/image-scoring-skills/blob/0b1c6d323c5c7677576fe079bbcf10d971f3b831/docs/jev-decision-layer.md).
+Primary entry points: [model eye evidence](https://github.com/synthet/image-scoring-model/blob/20bae89a25d923c56466fb1a0421572ad291e4a0/docs/architecture/eye-evidence-spec.md), [pipeline handoff](https://github.com/synthet/image-scoring-pipeline/blob/2269ef1c22481567153254988a9da11f698f5174/NEXT_STEPS.md), skills decision layer (private).
 
 ## Consolidation policy
 

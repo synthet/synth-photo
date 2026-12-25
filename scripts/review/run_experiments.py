@@ -17,7 +17,7 @@ def sha(path):
 
 def paths(siblings):
     pipeline = siblings / "image-scoring-pipeline"
-    skills = siblings / "image-scoring-skills"
+    skills = siblings / "private-prompts"
     model = siblings / "image-scoring-model"
     study = pipeline / "reports/model-selection-2026-10-01"
     measurements = skills / "work/disk/library-dedupe-2026-10-21/score/cleanup-dryrun-2026-10-23/shoots"
@@ -165,7 +165,7 @@ def eye():
 def dedupe(siblings):
     from scripts.neardupe_study.cleanup import physical, represent
 
-    root = siblings / "image-scoring-skills/work/disk/library-dedupe-2026-10-21/score/cleanup-dryrun-2026-10-23/shoots"
+    root = siblings / "private-prompts/work/disk/library-dedupe-2026-10-21/score/cleanup-dryrun-2026-10-23/shoots"
     result = []
     for path in sorted(root.glob("*/measurements.json")):
         doc = json.loads(path.read_text())
@@ -201,7 +201,7 @@ def main():
     assert receipt["runner_sha256"] == sha(__file__)
     for rel, expected in receipt["inputs"].items():
         assert sha(args.siblings / rel) == expected, "Frozen input drift: " + rel
-    for repo in ("image-scoring-pipeline", "image-scoring-skills"):
+    for repo in ("image-scoring-pipeline", "private-prompts"):
         sys.path.insert(0, str(args.siblings / repo))
     sys.path.insert(0, str(args.siblings / "image-scoring-model/src"))
     output = args.output / "experiment-results.json"

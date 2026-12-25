@@ -53,7 +53,7 @@ The existing `scripts/research/detector_benchmark/promotion_694_gate.py` and `te
 
 ## Skills draft PR #4
 
-[Draft PR #4](https://github.com/synthet/image-scoring-skills/pull/4) at `5f7d7d07f950b4e1b11def16db80db8e95790c88` changes four design/index documents. The available GitHub token cannot read its check-run/workflow details (HTTP 403); the connected integration also returned no workflow-run access. Consequently the actual remote failure log was not verified.
+Draft PR #4 (private) at `5f7d7d07f950b4e1b11def16db80db8e95790c88` changes four design/index documents. The available GitHub token cannot read its check-run/workflow details (HTTP 403); the connected integration also returned no workflow-run access. Consequently the actual remote failure log was not verified.
 
 The declared CI commands were reproduced locally using the exact PR source, matching read-only Git metadata, Python 3.11 and the declared PyYAML/pytest dependencies:
 

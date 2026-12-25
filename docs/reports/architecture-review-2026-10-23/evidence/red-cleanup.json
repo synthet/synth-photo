@@ -12,7 +12,7 @@
     "--tmpfs",
     "/tmp",
     "--mount",
-    "type=bind,source=D:/Projects/image-scoring-skills,target=/review,readonly",
+    "type=bind,source=D:/Projects/private-prompts,target=/review,readonly",
     "--workdir",
     "/review",
     "--entrypoint",

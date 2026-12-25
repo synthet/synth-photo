@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-REPOS = ("image-scoring-model", "image-scoring-pipeline", "image-scoring-skills")
+REPOS = ("image-scoring-model", "image-scoring-pipeline", "private-prompts")
 PRODUCT_ROOTS = {
     REPOS[0]: ("src/", "training/", "tools/", "tests/", "docs/", "scripts/"),
     REPOS[1]: ("modules/", "scripts/", "tests/", "docs/", "migrations/", "models/"),

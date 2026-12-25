@@ -20,7 +20,7 @@ The three sibling HEADs advanced. The integrity check found 60 changed baseline 
 |---|---|---|
 | image-scoring-model | `b80aa536c3597d9986ca3121fc0e6376741df57d` | `95036b3366568bd220762f4ad7d7eb8ee4bb3210` |
 | image-scoring-pipeline | `321d3a15f5ebf5f2de62cc212eb087eccf548f2e` | `3b1000c1c487825bef8c71ca40d9dcae5ae72978` |
-| image-scoring-skills | `98e8246250af3e06a344e351f2f00f3f6d6c33df` | `08d23a8b4b306bd01c72119b4967759b782b0727` |
+| private-prompts | `98e8246250af3e06a344e351f2f00f3f6d6c33df` | `08d23a8b4b306bd01c72119b4967759b782b0727` |
 
 The Private App files selected for runtime review retain their source hashes. Three instruction/documentation entries changed or were removed; they are reported by snapshot index in the integrity receipt. These changes were preserved.
 

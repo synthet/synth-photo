@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-10-24T02:47:13.318399+00:00",
-  "elapsed_seconds": 1.7912897000205703,
+  "started_at": "2026-10-24T03:08:20.169365+00:00",
+  "elapsed_seconds": 1.5525580000248738,
   "cwd": "D:\\Projects\\image-scoring",
   "command": [
     "docker",
@@ -12,7 +12,7 @@
     "--tmpfs",
     "/tmp",
     "--mount",
-    "type=bind,source=D:\\Projects\\image-scoring-skills,target=/review,readonly",
+    "type=bind,source=D:\\Projects\\private-prompts,target=/review,readonly",
     "--workdir",
     "/review",
     "--entrypoint",
@@ -44,7 +44,7 @@
   ],
   "timeout_seconds": 600,
   "exit_code": 0,
-  "output_sha256": "c9873edefc5944ceb3ed4a25d1a80bbab17bff401bcc15de89a8a7165b70ff4b",
-  "output_file": "image-scoring-skills-docs.log",
+  "output_sha256": "5ed9c2807469931ecc70d88b4d7a8834cc5380a4345faaf1de4d1ae3bde11ab8",
+  "output_file": "private-prompts-docs-final.log",
   "campaign_gpu_hours": 0
 }
