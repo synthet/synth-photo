@@ -37,7 +37,7 @@ Format: `- YYYY-MM-DD: <verb> — <details and paths>` (verbs: `created`, `updat
 
 - 2026-10-23: created — model/pipeline/skills synergy research summary and reports index; detailed source-linked consolidation belongs to the shared LLM Wiki Image Scoring bundle.
 - 2026-10-23: ingested — shared wiki consolidation added 15 sources and 26 candidate claims with immutable revision locators; canonical validation reported zero errors and candidate-inclusive rendering completed for 143 pages.
-- 2026-10-23: updated — recorded the newer sibling architecture campaign, seven source-derived specs, two regression fixes and inconclusive CPU redesign comparisons; added read-only Kestrel review and a Nikon focus evidence enhancement plan with eleven-file metadata evidence and explicit coverage gaps.
+- 2026-10-23: updated — recorded the newer sibling architecture campaign, seven source-derived specs, two regression fixes and inconclusive CPU redesign comparisons; added read-only Private App review and a Nikon focus evidence enhancement plan with eleven-file metadata evidence and explicit coverage gaps.
 
 ## 2026-07
 

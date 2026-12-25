@@ -15,7 +15,7 @@ Three hub reports were ingested through the canonical local CLI in agent mode. F
 | Hub source | Immutable source revision | SHA-256 |
 |---|---|---|
 | `image-scoring/docs/reports/architecture-review-2026-10-23/INDEX.md` | `f07cd241-dc7c-42fe-ad31-198a1e2107c3` | `216743c7c3fc2186649ae8b1a7c6394afe2de6054be857d2aded6eca871c921a` |
-| `image-scoring/docs/reports/architecture-review-2026-10-23/kestrel-as-built.md` | `c5544833-d035-4d57-b7c5-c433890f4511` | `3cb168985486c4430dbae3b9cd573e1fcb7daf65e742f0b2655290120dabad7f` |
+| `image-scoring/docs/reports/architecture-review-2026-10-23/private-app-as-built.md` | `c5544833-d035-4d57-b7c5-c433890f4511` | `3cb168985486c4430dbae3b9cd573e1fcb7daf65e742f0b2655290120dabad7f` |
 | `image-scoring/docs/planning/focus-evidence-synergy-2026-10-23.md` | `74dc45db-61a3-4442-9bf4-2ee44abb4d1e` | `7899afbe8a5e791284f70d4748b6d4c0b44b8ca88e51e0b84e9f688dd652996c` |
 
 ## Integrity and retrieval

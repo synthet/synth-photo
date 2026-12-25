@@ -70,7 +70,6 @@ flowchart LR
 
 | Folder | Role |
 |--------|------|
-| `kestrel` | Wildlife burst culling: Python scorer and desktop review. Local only; `clone-siblings.ps1` skips it because the manifest has no clone URL. |
 
 ## Canonical sources
 

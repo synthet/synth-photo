@@ -30,7 +30,7 @@ Two TODO(KEY) comments in the secret-detection helpers describe placeholder synt
 | model | 65 | 39 | 0 |
 | ui | 30 | 11 | 4 |
 | skills | 121 | 41 | 1 |
-| kestrel | 58 | 25 | 0 |
+| Private App | 58 | 25 | 0 |
 
 ## hub — 6 markers
 
@@ -380,6 +380,6 @@ No matching markers in the scanned scope.
 |---|---|---|
 | TODO | `scripts/ci/secret_detection.py:49` | TODO(KEY) markers |
 
-## kestrel — 0 markers
+## Private App — 0 markers
 
 No matching markers in the scanned scope.

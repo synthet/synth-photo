@@ -10,15 +10,15 @@ okf_version: 0.1
 
 # Cross-project vision stack comparison and plan
 
-Read-only survey of the model, pipeline, skills, Kestrel and gallery repositories on 2026-11-01.
+Read-only survey of the model, pipeline, skills, Private App and gallery repositories on 2026-11-01.
 The counts are files under production paths that mention each name (model `src/`, `scripts/` and
 `training/`; pipeline `modules/`; skills `scripts/neardupe_study/` and `scripts/score_analytics/`;
-Kestrel `kestrel-py/`; gallery `src/` and `electron/`), excluding tests, scratch and environments.
+Private App `private-app/`; gallery `src/` and `electron/`), excluding tests, scratch and environments.
 A count shows presence, not usage volume. Config values and the database were not read.
 
 ## 1. Models and algorithms by repository
 
-| Model / algorithm | Model | Pipeline | Skills | Kestrel | Gallery | Owner today |
+| Model / algorithm | Model | Pipeline | Skills | Private App | Gallery | Owner today |
 |---|---:|---:|---:|---:|---:|---|
 | MUSIQ / LIQE / TOPIQ / ARNIQA (IQA) | 0 | 13 / 39 / 25 / 10 | 0 / 3 / 3 / 2 | 0 | 2 / 13 / 4 / 3 | pipeline (others read scores) |
 | CLIP quality | 0 | 23 | 8 | 0 | 5 | pipeline |
@@ -28,7 +28,7 @@ A count shows presence, not usage volume. Config values and the database were no
 | DINOv3 | 0 | 0 | 4 | 0 | 0 | skills study only; pipeline#741 proposes it |
 | SSCD (copy detection) | 0 | 0 | 12 | 0 | 0 | skills study only; pipeline#606 pilot |
 | YOLO / Ultralytics | 17 | 8 | 0 | 0 | 0 | model (`bird_detect_v1`) |
-| RTMDet / RTMPose | 7 / 2 | 3 / 0 | 0 | 2 / 2 | 0 | model; Kestrel runs its own |
+| RTMDet / RTMPose | 7 / 2 | 3 / 0 | 0 | 2 / 2 | 0 | model; Private App runs its own |
 | SAM 2 | 1 | 1 | 0 | 0 | 0 | model |
 | DISK + LightGlue (+ homography) | 0 | 0 | 3 | 0 | 0 | skills study |
 | pHash / dHash | 0 | 0 | 16 | 0 | 0 | skills study |
@@ -38,7 +38,7 @@ A count shows presence, not usage volume. Config values and the database were no
 
 ## 2. Heuristics side by side
 
-| Heuristic | Model | Pipeline | Skills | Kestrel |
+| Heuristic | Model | Pipeline | Skills | Private App |
 |---|---|---|---|---|
 | Sharpness | eye crops: plain Laplacian variance / 500, blended `0.45*sharpness + 0.35*clarity + 0.20*edge_energy` | `focus_quality.py`: Immerkaer noise estimate, Laplacian variance minus `20*sigma^2`, subject vs context ring at native resolution | vendored copy of the pipeline statistic at `bfafd1b5` (no drift as of 2026-11-01) | gradient statistic, `detail_score` half-saturation at 12 levels/px; noise estimated separately (MAD on flat pixels, ADR-0008) and scored as its own `clean` term, not subtracted from detail |
 | Grouping | — | stacks by visual similarity; `clustering.default_time_gap` defaults to 120 s | keep-one "same moment": pose tolerances and measured pairs, no time gap | `DEFAULT_GAP_MS = 500` (250–3000) |
@@ -52,7 +52,7 @@ A count shows presence, not usage volume. Config values and the database were no
    `laplacian_variance / 500` formula the pipeline removed, because sensor noise moved the
    variance from 0.019 to 4435 on a defocused region. Filed as model#8. Skills#25 plans raw
    Laplacian/Tenengrad features and should reuse the noise-corrected statistic.
-2. **"Burst" means three different things:** 500 ms (Kestrel), 120 s plus visual similarity
+2. **"Burst" means three different things:** 500 ms (Private App), 120 s plus visual similarity
    (pipeline stacks) and pose equivalence (keep-one). Box formats also differ between model and
    pipeline. Filed as hub#1 (vision terms contract).
 3. **Two deletion executors.** The skills study copy lacks the pipeline copy's human-label
@@ -61,7 +61,7 @@ A count shows presence, not usage volume. Config values and the database were no
 4. **Stale roadmap.** The planned `paired-physical-v1` pipeline module was never built and keep-one
    replaced its rule. Filed as skills#31.
 5. **Three noise treatments for sharpness.** The pipeline subtracts the noise term from the
-   Laplacian variance; Kestrel scores noise as a separate penalty but leaves its gradient detail
+   Laplacian variance; Private App scores noise as a separate penalty but leaves its gradient detail
    and blur fast-reject uncorrected; the model eye scorer ignores noise (item 1). The hub
    contract (hub#1) should name one statistic as canonical and record why the others differ.
 6. **A model name without a producer.** The gallery lists `qalign` in `electron/scoringModels.ts`,
@@ -89,7 +89,7 @@ A count shows presence, not usage volume. Config values and the database were no
   `neardupe_maintenance`); skills to gallery through versioned read-only JSON exports (as for
   `driftara-representative-preview/1`); skills judge harness reused by the model repo for QC.
 - **Shared focus statistic.** The pipeline's noise-corrected sharpness is already vendored into
-  skills; extending it to the model eye scorer and Kestrel removes the largest numerical conflict.
+  skills; extending it to the model eye scorer and Private App removes the largest numerical conflict.
 
 ## 5a. pgvector embeddings from sibling projects
 
@@ -104,7 +104,7 @@ Pipeline spaces today (`modules/embedding_spaces.py`): `mobilenet_v2_imagenet_ga
 | SSCD bird crop (512) | skills study | 9/300 variant pairs at the floor; copy/same-capture signal | **pipeline#744** |
 | pHash/dHash `bit(64)` with Hamming search | skills `hash_tiers.py` | exact and trivial copies; replaces per-study hash tiers | **pipeline#744** (part 2) |
 | DINOv2 patch-mean crop | skills study | dominated by DINOv3-B | Reject |
-| Model repo / Kestrel embeddings | — | neither produces image embeddings today | None; revisit if model#7 trains on eye-crop features |
+| Model repo / Private App embeddings | — | neither produces image embeddings today | None; revisit if model#7 trains on eye-crop features |
 
 All new spaces follow the one-identity-per-input-mode rule (pipeline#641), stay opt-in, and are
 never deletion gates by themselves (pipeline#606).

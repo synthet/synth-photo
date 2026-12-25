@@ -16,7 +16,7 @@ okf_version: 0.1
 - the skills keep-one operations plan (local, not committed).
 
 All of these were read on 2026-11-02 together with the pipeline, gallery, mobile, UI, skills and
-Kestrel repositories. Every file reference below was checked in that survey.
+Private App repositories. Every file reference below was checked in that survey.
 
 **Update 2026-11-03.** Model PRs #25, #29, #30, #31 and #32 merged, and model issues #26, #27 and #28 are closed. Two things changed:
 - The fleet path is now measured (section 1).
@@ -90,7 +90,7 @@ Both PRs merged on 2026-11-03 (UTC). Every finding below still holds on model `m
 | **gallery** | Stop hardcoding the 0.8 floor in `electron/db.ts`. Take eyes or the floor from the pipeline API (`GET /api/images/{id}` already returns filtered `eye_keypoints`). Show an "unreliable eye" state instead of dropping the eye silently. | S | hub contract |
 | **ui** | Add codes to `src/constants/evidenceDisplay.ts` for a low-confidence eye and a non-bird subject. `small_subject_second_pass` and `head_unverified` already exist. Reuse the `keypointOccluded` / `experimental` tokens for the style. | XS | — |
 | **mobile** | The cheapest source of eye ground truth at scale: a `presence` or `box_quality` task with `secondaryAsset: 'eye_crop'` ("is this a real, visible eye?") measures false eyes on hidden sides with no schema change. Point labels would need a new `geometry.points` answer field. | S / M | — |
-| **Kestrel** | Read-only behaviour evidence only (its AGENTS.md and ADR-0056): ONNX-only runtime, open checkpoints, and no naming of other applications' private weights. Useful to it: the detector-agreement result; the gap between CUB and the library; the benchmark method (PCK by box diagonal, thresholds frozen on a public set, bootstrap intervals) for its Spec 04; and scoring its mammal pose stage on the owner's 70 labelled non-bird subjects. | S | — |
+| **Private App** | Read-only behaviour evidence only (its AGENTS.md and ADR-0056): ONNX-only runtime, open checkpoints, and no naming of other applications' private weights. Useful to it: the detector-agreement result; the gap between CUB and the library; the benchmark method (PCK by box diagonal, thresholds frozen on a public set, bootstrap intervals) for its Spec 04; and scoring its mammal pose stage on the owner's 70 labelled non-bird subjects. | S | — |
 | **hub** | Add the eye-confidence floor and keypoint provider identity to the [vision terms contract](../specs/vision-terms-contract.md). Ingest the **committed** report into the LLM wiki; never `docs/private/`. | XS | — |
 
 ## 4. Synergies
@@ -110,7 +110,7 @@ Both PRs merged on 2026-11-03 (UTC). Every finding below still holds on model `m
 5. **Non-bird coverage as one thread:**
    - keep-one Phase 6.1 (non-bird shoots currently yield 0 removals);
    - the benchmark's 70 labelled non-bird subjects (cats, deer, squirrels and others);
-   - Kestrel's mammal pose stage.
+   - Private App's mammal pose stage.
 
    The 70 subjects serve as an evaluation set only.
 6. **Change control.** Any keypoint model, detector or floor change in the pipeline bumps `provider_version` / `provider_config_hash`. Keep-one's input identity check (section 5, item 2) then catches it.
@@ -142,7 +142,7 @@ Both PRs merged on 2026-11-03 (UTC). Every finding below still holds on model `m
 | 9 | Mobile `eye_crop` presence tasks for false-eye ground truth | mobile | S |
 | 10 | `bird_pose_15_v0` as the keypoint model (owner decision) | model + pipeline | M |
 | 11 | UI codes and the gallery "unreliable eye" state | ui, gallery | S |
-| 12 | Non-bird eyes: Kestrel mammal stage on the 70 labelled subjects | Kestrel (read-only use of the model repository's local labels) | S |
+| 12 | Non-bird eyes: Private App mammal stage on the 70 labelled subjects | Private App (read-only use of the model repository's local labels) | S |
 
 These rules apply to every item:
 - the 147-frame sample stays a test set;

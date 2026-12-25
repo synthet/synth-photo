@@ -52,7 +52,7 @@ Done means:
 | Weighted composite `w1*blur + w2*faces + ...` | Contradicts audit findings | 2026-10-23 architecture review: normalization discontinuity, model redundancy; ranking, suppression and editorial fit kept separate | Reject |
 | YuNet faces, Detectron2 | Not applicable | wildlife: RTMDet/YOLO, bird/head/eye localization, BioCLIP | Reject |
 | SSIM "most central frame" tie-break | Weaker than in use | physical gate, keeper policy, judge panels, Jev | Reject |
-| Time-based burst grouping | Built | Kestrel 500 ms gap; pipeline stacks | Already built |
+| Time-based burst grouping | Built | Private App 500 ms gap; pipeline stacks | Already built |
 | Burst alignment and merge (HDR+, denoise) | Out of scope | the ecosystem selects frames, it does not synthesize them | Reject |
 | DALI, PyTorchVideo | Not needed | no video; decode reuse tracked separately | Reject |
 | AVA, Deep1B, Copydays benchmarks | Mostly mismatched | evaluation uses frozen capture-group splits and human-blind labels | Reject; Copydays optional (D) |

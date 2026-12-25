@@ -9,7 +9,7 @@
     "model",
     "ui",
     "skills",
-    "kestrel"
+    "private-app"
   ],
   "project_url": "https://github.com/users/synthet/projects/1",
   "board_items_received": 319,
@@ -6325,7 +6325,7 @@
       "untracked_entries": 0
     },
     {
-      "id": "kestrel",
+      "id": "private-app",
       "head": "34aaade502077ae5c76ba25497d8fa1d36477f37",
       "branch": "slice-2-app",
       "tracking": "origin/slice-2-app",
@@ -8894,7 +8894,7 @@
       "documentation_files_scanned": 41
     },
     {
-      "repository": "kestrel",
+      "repository": "private-app",
       "source_files_scanned": 58,
       "documentation_files_scanned": 25
     }
@@ -9055,8 +9055,8 @@
       "github": "synthet/image-scoring-skills"
     },
     {
-      "id": "kestrel",
-      "github": "synthet/krestel"
+      "id": "private-app",
+      "github": "private"
     }
   ],
   "post_collection_updates": [

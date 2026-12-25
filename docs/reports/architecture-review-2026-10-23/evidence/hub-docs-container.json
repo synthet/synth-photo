@@ -28,7 +28,7 @@
     "--only",
     "reports/architecture-review-2026-10-23/INDEX.md",
     "--only",
-    "reports/architecture-review-2026-10-23/kestrel-as-built.md",
+    "reports/architecture-review-2026-10-23/private-app-as-built.md",
     "--only",
     "reports/INDEX.md",
     "--only",

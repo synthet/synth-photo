@@ -44,7 +44,7 @@
     }
   },
   {
-    "path": "image-scoring/docs/reports/architecture-review-2026-10-23/kestrel-as-built.md",
+    "path": "image-scoring/docs/reports/architecture-review-2026-10-23/private-app-as-built.md",
     "sha256": "3cb168985486c4430dbae3b9cd573e1fcb7daf65e742f0b2655290120dabad7f",
     "command": [
       "~/.local/bin/llmwiki.exe",
@@ -54,7 +54,7 @@
       "--mode",
       "agent",
       "ingest",
-      "D:\\Projects\\image-scoring\\docs\\reports\\architecture-review-2026-10-23\\kestrel-as-built.md",
+      "D:\\Projects\\image-scoring\\docs\\reports\\architecture-review-2026-10-23\\private-app-as-built.md",
       "--rights",
       "unknown",
       "--idempotency-key",
@@ -70,7 +70,7 @@
         "idempotency_key": "architecture-review-2026-10-23:3cb168985486c4430dbae3b9cd573e1fcb7daf65e742f0b2655290120dabad7f",
         "kind": "ingest_file",
         "request": {
-          "path": "D:\\Projects\\image-scoring\\docs\\reports\\architecture-review-2026-10-23\\kestrel-as-built.md",
+          "path": "D:\\Projects\\image-scoring\\docs\\reports\\architecture-review-2026-10-23\\private-app-as-built.md",
           "rights": "unknown"
         },
         "result": {

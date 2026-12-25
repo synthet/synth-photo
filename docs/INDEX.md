@@ -31,7 +31,7 @@ okf_version: 0.1
 
 ## Feature specifications (cross-repo)
 
-- [planning/focus-evidence-synergy-2026-10-23.md](planning/focus-evidence-synergy-2026-10-23.md) — proposed Nikon/Kestrel/model/pipeline/skills integration and acceptance criteria
+- [planning/focus-evidence-synergy-2026-10-23.md](planning/focus-evidence-synergy-2026-10-23.md) — proposed Nikon/Private App/model/pipeline/skills integration and acceptance criteria
 - [specs/05-diagnostics-and-visual-inspection.md](specs/05-diagnostics-and-visual-inspection.md) — behaviour authority
 
 ## Activity
