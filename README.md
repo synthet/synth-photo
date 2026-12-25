@@ -1,4 +1,6 @@
-# Synth Photo — meta workspace
+<img src="assets/icon-256.png" width="96" height="96" alt="Synth Photo icon">
+
+# Synth Photo
 
 Umbrella hub for the **Synth Photo** ecosystem: sibling git repos cloned under one parent folder. This repo does not ship application runtime code; it holds the **multi-root Cursor/VS Code workspace**, a **repo manifest**, and **cross-repo scripts**.
 
@@ -48,7 +50,7 @@ Gallery API port discovery and skills MCP expect **backend as a sibling** unless
 | [`scripts/clone-siblings.ps1`](scripts/clone-siblings.ps1) | Clone repos from the manifest |
 | [`scripts/git-status-all.ps1`](scripts/git-status-all.ps1) | Short `git status` across siblings |
 | [`scripts/jev-mcp-integrate.ps1`](scripts/jev-mcp-integrate.ps1) | Wire `jev-mcp` (MCP, skill sync, doctor) |
-| [`scripts/llmwiki-sync-ecosystem.ps1`](scripts/llmwiki-sync-ecosystem.ps1) | Ingest OKF bundle → LLM Wiki + render |
+| [`scripts/llmwiki-sync-ecosystem.ps1`](scripts/llmwiki-sync-ecosystem.ps1) | Ingest OKF bundle → Synth Agent Wiki + render |
 
 ## Cursor / agents
 
@@ -57,7 +59,7 @@ Agent scaffold from **[synth-agent-framework](https://github.com/synthet/synth-a
 - **[AGENTS.md](AGENTS.md)** — umbrella scope vs sibling repos.
 - **[docs/FRAMEWORK_AND_WIKI.md](docs/FRAMEWORK_AND_WIKI.md)** — framework fork policy + `llmwiki-ro-core`.
 - **[docs/guides/JEV_ENGINEERING_ADOPTION.md](docs/guides/JEV_ENGINEERING_ADOPTION.md)** — *Jev Engineering for Coding Agents* PDF → backend harness + `jev-mcp`.
-- **LLM Wiki OKF bundle** — `synthet-llm-wiki/docs/ecosystems/image-scoring/`; sync: `.\scripts\llmwiki-sync-ecosystem.ps1` ([`docs/llm-wiki/README.md`](docs/llm-wiki/README.md)).
+- **Synth Agent Wiki OKF bundle** — `synthet-llm-wiki/docs/ecosystems/image-scoring/`; sync: `.\scripts\llmwiki-sync-ecosystem.ps1` ([`docs/llm-wiki/README.md`](docs/llm-wiki/README.md)).
 - **[`.cursor/README.md`](.cursor/README.md)** — multi-root MCP (`mcp.example.json`).
 
 Canonical product docs stay in **synth-photo-engine** and **synth-photo-gallery**; do not duplicate long setup guides here.
