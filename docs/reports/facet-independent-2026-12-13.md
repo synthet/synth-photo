@@ -22,7 +22,7 @@ The source baseline is [Facet 332792c7](https://github.com/ncoevoet/facet/tree/3
 |---|---|---|---|
 | synth-photo | 89cf4c6 | Regression CLI, tests and independent comparison | Measure model-specific tolerances on repeat runs |
 | image-scoring-pipeline | ed0535db | Sidecar ownership, missing-file safeguards, model activation, focus separation, absolute tag floors and retrieval experiment | Real sidecars, network storage, model weights and product database |
-| image-scoring-skills | (private) | Sequence protection and per-tier elimination evidence | Reviewed shoots and editorial evaluation |
+| private-prompts | (private) | Sequence protection and per-tier elimination evidence | Reviewed shoots and editorial evaluation |
 | image-scoring-ui | 3f20309 | Numeric availability and provenance presentation | Release the package through the normal process |
 | synth-photo-gallery | 013565f | Viewer evidence, consecutive-frame comparison and subject crop | Review on rotated RAW/JPEG pairs and high-DPI displays |
 | synth-photo-labeler | 32b8bc4 | Atomic capture, retry recovery, ordered event delivery and correction events | Mobile restart, interrupted network and consumer rollout |

@@ -85,7 +85,7 @@ GPU speedups are unsourced; the Mermaid labels contain unquoted parentheses and 
 4. Decide: **adopt** only if agreement improves on held-out shoots with no flip on protected or
    direct-keeper invariants; **inconclusive** if fewer than 30 labelled tie clusters exist;
    otherwise **reject**. Use Jev only for disputed individual flips, over sanitized summaries.
-5. Record the decision in `image-scoring-skills/docs/` and, if adopted, propose a versioned
+5. Record the decision in `private-prompts/docs/` and, if adopted, propose a versioned
    keeper policy (e.g. `keeper-v2-borda`) behind the existing consumer gates. Activation is a
    separate, owner-approved change.
 
@@ -105,7 +105,7 @@ Do not start without owner approval.
 
 ## 5. Constitution check
 
-- **Owning repos:** the study belongs to `image-scoring-skills`, the profiling to
+- **Owning repos:** the study belongs to `private-prompts`, the profiling to
   `image-scoring-pipeline`; the hub holds only this plan.
 - **Backlog:** create one issue per work item (skills: B; pipeline: C1) and claim it before
   starting. Creating issues is a remote write and needs approval.
@@ -121,7 +121,7 @@ Do not start without owner approval.
 
 ## 6. Tests (write first, see them fail)
 
-`image-scoring-skills/scripts/neardupe_study/test_keeper_borda.py`:
+`private-prompts/scripts/neardupe_study/test_keeper_borda.py`:
 
 | Test | AC |
 |---|---|
@@ -186,14 +186,14 @@ panels, Jev tie answers), so the first task counts them by class.
 | ID | Role | Repo / files | Depends | AC | Verification / evidence |
 |---|---|---|---|---|---|
 | T-1 | hub agent | hub `docs/planning/cv-library-report-adoption-2026-11-01.md` | — | AC-1 | lint exit 0, term scan 0 |
-| T-2 | owner | GitHub: one issue in `image-scoring-skills` (B), one in `image-scoring-pipeline` (C1), each linking this plan | T-1 | — | done: [skills #24](https://github.com/synthet/image-scoring-skills/issues/24), [pipeline #738](https://github.com/synthet/image-scoring-pipeline/issues/738) |
+| T-2 | owner | GitHub: one issue in `private-prompts` (B), one in `image-scoring-pipeline` (C1), each linking this plan | T-1 | — | done: skills #24 (private), [pipeline #738](https://github.com/synthet/image-scoring-pipeline/issues/738) |
 | T-3 | skills agent | coordinate with the session on `feat/neardupe-keep-one`; create a worktree from the default branch, or from that branch once merged | T-2 | — | `git worktree list`; peer reply recorded |
 | T-4 | skills agent | read-only inventory: labelled tie clusters per frozen shoot, split by label class (owner-applied, judge, Jev); `scripts/neardupe_study/experiments/keeper_borda_inventory.py` | T-3 | AC-5 | JSON counts; stop with **inconclusive** if fewer than 30 labelled tie clusters |
 | T-5 | skills agent | write failing tests `scripts/neardupe_study/test_keeper_borda.py` (7 tests, section 6) | T-3 | AC-2..4 | `pytest -q scripts/neardupe_study/test_keeper_borda.py` fails for the missing policy |
 | T-6 | skills agent | add a `pairwise-wins` policy to `experiments/keepone.py` (or `experiments/keeper_borda.py` called through `policy=`); current policy stays the default | T-5 | AC-2..4 | — |
 | T-7 | skills agent | make T-5 pass; run the existing keeper/keep-one tests unchanged | T-6 | AC-2..4 | `pytest -q scripts/neardupe_study/test_keeper.py scripts/neardupe_study/test_keeper_borda.py scripts/neardupe_study/test_experiments.py -k "keeper or KeepOne"`; `ruff check scripts/neardupe_study` |
 | T-8 | skills agent | replay both policies on the frozen shoots via `e0.load_rows` (engine hash must match); report agreement, flips, flips by label class, denominators | T-4, T-7 | AC-5 | report JSON + markdown under `work/` (not committed) and a summary in `docs/` |
-| T-9 | skills agent + owner | decision adopt / reject / inconclusive per section 4; Jev only for disputed flips over sanitized numbers | T-8 | AC-5 | decision recorded in `image-scoring-skills/docs/` |
+| T-9 | skills agent + owner | decision adopt / reject / inconclusive per section 4; Jev only for disputed flips over sanitized numbers | T-8 | AC-5 | decision recorded in `private-prompts/docs/` |
 | T-10 | pipeline agent | `scripts/benchmarks/focus_quality_profile.py`: frozen 200-crop sample, `focus_quality.analyze` median/p95, phase share | T-2 | AC-6 | receipt JSON with sample hash, hardware, timings |
 | T-11 | pipeline agent + owner | go/no-go for C2 (>= 15% of the phase or > 20 ms per crop) | T-10 | AC-6 | note on the C1 issue |
 

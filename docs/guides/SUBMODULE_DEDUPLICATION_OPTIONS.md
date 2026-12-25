@@ -16,7 +16,7 @@ okf_version: 0.1
 
 ## Context & Problem Statement
 
-The `image-scoring` repository previously registered Git submodules for all components (`image-scoring-pipeline`, `image-scoring-gallery`, `image-scoring-mobile`, `image-scoring-model`, `image-scoring-ui`, `image-scoring-skills`).
+The `image-scoring` repository previously registered Git submodules for all components (`image-scoring-pipeline`, `image-scoring-gallery`, `image-scoring-mobile`, `image-scoring-model`, `image-scoring-ui`, `private-prompts`).
 
 On the local Windows development machine, repositories have historically resided as **siblings** in `D:\Projects\<repo>` to support relative path discovery (e.g. `../image-scoring-pipeline` by MCP servers, gallery lock files, and local packages).
 
@@ -34,7 +34,7 @@ An analysis was performed across all six component checkouts to measure disk usa
 | **`image-scoring-gallery`** | **1.09 GB** (`node_modules`, builds) | **9.0 MB** (Source only) |
 | **`image-scoring-mobile`** | **458 MB** (`node_modules`, cache) | **1.1 MB** (Source only) |
 | **`image-scoring-model`** | **1.39 GB** (`.venv`, cached weights) | **0.6 MB** (Source only) |
-| **`image-scoring-skills`** | **255 MB** | **1.1 MB** (Source only) |
+| **`private-prompts`** | **255 MB** | **1.1 MB** (Source only) |
 | **`image-scoring-ui`** | **25.6 MB** | **0.1 MB** (Source only) |
 | **TOTAL** | **~25.1 GB** | **~110.5 MB** |
 

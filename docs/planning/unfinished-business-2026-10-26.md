@@ -54,7 +54,7 @@ These recommendations respect existing Stage and ownership; they do not promote 
 | Order | Next action | Owner and existing record | Observable completion |
 |---|---|---|---|
 | 1 | Review/merge the now-clean PR #591; regenerate the inherited stale inventory and complete design review for draft skills #4. Preserve the verified, untracked #694 tooling while reconciling the local checkout with merged #679/#696. | Pipeline/skills; PR list below | Each PR has a documented disposition and relevant current checks; no unrelated local edits are bundled. |
-| 2 | Continue the source-current duplicate-study closeout already reported in progress: verify v2, repair the held eleven April rows, then perform the separately bound April v3 replay. | Skills [#5](https://github.com/synthet/image-scoring-skills/issues/5), pipeline [#601](https://github.com/synthet/image-scoring-pipeline/issues/601) | All 10,077 development-frame identities are source-current; reused January/February snapshots verify; preservation and replay receipts exist. This is not permission to launch or interrupt another run. |
+| 2 | Continue the source-current duplicate-study closeout already reported in progress: verify v2, repair the held eleven April rows, then perform the separately bound April v3 replay. | Skills #5 (private), pipeline [#601](https://github.com/synthet/image-scoring-pipeline/issues/601) | All 10,077 development-frame identities are source-current; reused January/February snapshots verify; preservation and replay receipts exist. This is not permission to launch or interrupt another run. |
 | 3 | Resolve the localization promotion prerequisite before judging the frozen fresh sample. | Pipeline [#694](https://github.com/synthet/image-scoring-pipeline/issues/694), [#638](https://github.com/synthet/image-scoring-pipeline/issues/638) | Three judges meet the unchanged 18/20 calibration rule; otherwise retain HOLD. Current record has only one qualified judge. |
 | 4 | Reproduce and address the highest-priority Ready work without duplicating in-flight changes. Security #218, missing phase-state #166 and grouping bug #278 are concrete candidates. | Pipeline Ready queue; existing assignees and claim rules apply | A bounded reproduction, scoped fix and targeted regression check for the selected issue. [#253](https://github.com/synthet/image-scoring-pipeline/issues/253) and [#143](https://github.com/synthet/image-scoring-pipeline/issues/143) are also P1 Ready epics, not single small fixes. |
 | 5 | Define the next AF geometry conformance increment, preserving the distinction between camera target and anatomical eye. | Pipeline [#322](https://github.com/synthet/image-scoring-pipeline/issues/322), [#325](https://github.com/synthet/image-scoring-pipeline/issues/325), [#423](https://github.com/synthet/image-scoring-pipeline/issues/423) | Tests for all eight EXIF orientations, centre semantics, active-area/rendition transforms and unavailable evidence; independent real-image landmarks before alignment assertions. |
@@ -106,7 +106,7 @@ Existing epic [#645](https://github.com/synthet/image-scoring-pipeline/issues/64
 
 ### Duplicate research, coverage and guarded application
 
-Use the latest working [skills closeout record](https://github.com/synthet/image-scoring-skills/blob/main/docs/library-dedupe-status.md), skills [#5](https://github.com/synthet/image-scoring-skills/issues/5) and pipeline epic [#601](https://github.com/synthet/image-scoring-pipeline/issues/601). Working status text may be ahead of the linked committed page; its hash is retained in the snapshot.
+Use the latest working skills closeout record (private), skills #5 (private) and pipeline epic [#601](https://github.com/synthet/image-scoring-pipeline/issues/601). Working status text may be ahead of the linked committed page; its hash is retained in the snapshot.
 
 | Task | Latest reported state | Exit / remaining decision |
 |---|---|---|
@@ -163,7 +163,7 @@ The pipeline and model branch snapshots have no configured upstream. That fact a
 |---|---|---|
 | Pipeline [#679](https://github.com/synthet/image-scoring-pipeline/pull/679) | Merged; five CI checks passed | No further conflict resolution or merge task. Reconcile local checkouts without overwriting active work. |
 | Pipeline [#591](https://github.com/synthet/image-scoring-pipeline/pull/591) | Open, CLEAN/MERGEABLE after `6809cc08`; all eight CI checks passed | Review and merge through the owning workflow. Remaining #549 acceptance work is not completed by conflict resolution. |
-| Skills [#4](https://github.com/synthet/image-scoring-skills/pull/4) | Draft, merge state UNSTABLE; local reproduction finds inherited inventory drift, other checks and 30 tests pass | Regenerate the inventory and complete design review. Remote CI job logs were inaccessible, so the exact remote failure remains unverified. |
+| Skills #4 (private) | Draft, merge state UNSTABLE; local reproduction finds inherited inventory drift, other checks and 30 tests pass | Regenerate the inventory and complete design review. Remote CI job logs were inaccessible, so the exact remote failure remains unverified. |
 
 ## Documentation, knowledge and queue hygiene
 

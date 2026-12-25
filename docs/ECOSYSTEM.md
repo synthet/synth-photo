@@ -66,11 +66,6 @@ flowchart LR
 | Backend SPA, Gallery | UI package | `file:../image-scoring-ui` or GitHub tag dependency |
 | Skills | Backend | Sibling path + `.cursor/mcp.json` stdio or SSE |
 
-## Local instruments
-
-| Folder | Role |
-|--------|------|
-
 ## Canonical sources
 
 Do not fork long guides into this hub. Prefer:
