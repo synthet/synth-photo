@@ -84,7 +84,7 @@ Source: ncoevoet/facet @ 332792c (MIT), read-only. Our refs are relative to each
   "why_it_matters": "Neighbouring frames correct a context-blind classifier's isolated misreads, and the posterior reports the run's certainty.",
   "our_owner": "pipeline",
   "our_state": "absent",
-  "our_evidence": "scene_route stores per-image probs and cosines as JSON (scene_route.py:189-212), but nothing smooths across frames: rg finds no viterbi or smoothing in the pipeline or kestrel-py. Behaviour (perched, in flight) exists only as prompt synonyms inside wildlife_bird (scene_route.py:27-33). Orca fins scored as birds at p up to 0.98 (scene_route.py:87-89) is the kind of isolated misread this fixes.",
+  "our_evidence": "scene_route stores per-image probs and cosines as JSON (scene_route.py:189-212), but nothing smooths across frames: rg finds no viterbi or smoothing in the pipeline or private-app. Behaviour (perched, in flight) exists only as prompt synonyms inside wildlife_bird (scene_route.py:27-33). Orca fins scored as birds at p up to 0.98 (scene_route.py:87-89) is the kind of isolated misread this fixes.",
   "disposition": "adapt",
   "effort": "M",
   "licence_note": "code MIT; scipy BSD",
@@ -140,7 +140,7 @@ Source: ncoevoet/facet @ 332792c (MIT), read-only. Our refs are relative to each
   "why_it_matters": "Wildlife keywords are a taxonomy (Order|Family|Species). Without tombstones, the next tagging run brings back a keyword the user removed.",
   "our_owner": "pipeline",
   "our_state": "partial",
-  "our_evidence": "Keywords are flat keywords_dim + image_keywords.source with a replace-only-auto rule (docs/architecture/pipeline/phases/keywords.md:132-142). The pipeline writes flat `species:Name` (bird_species.py:8) and no lr:hierarchicalSubject (rg). kestrel writes `Kestrel|Species|Name` (kestrel-py/src/kestrel/xmp.py:95-106,154). rg finds no keyword rename, merge or delete API in the pipeline or the gallery. lightroom-classic-mcp add_keywords keeps only the leaf of a `>` path (CommandHandlers.lua:128-145).",
+  "our_evidence": "Keywords are flat keywords_dim + image_keywords.source with a replace-only-auto rule (docs/architecture/pipeline/phases/keywords.md:132-142). The pipeline writes flat `species:Name` (bird_species.py:8) and no lr:hierarchicalSubject (rg). Private App writes `App|Species|Name` (private-app/xmp.py:95-106,154). rg finds no keyword rename, merge or delete API in the pipeline or the gallery. lightroom-classic-mcp add_keywords keeps only the leaf of a `>` path (CommandHandlers.lua:128-145).",
   "disposition": "adapt",
   "effort": "L",
   "licence_note": "code MIT",
@@ -206,5 +206,5 @@ SURPRISES
 - **Priors nudge at the cosine scale, before the temperature,** so a weight of 0.04 flips only near-ties and never moves the 'other' gate (moment_classifier.py:82-111). Bird-box count and area could be our structural priors; facet's face rules do not transfer.
 - **Bugs in facet's own tag path:** RAM++ accepts a threshold and never applies it (models/ram_tagger.py:149-206). The deprecated VLM composition analyzer returns 5.0 on error (models/vlm_composition.py:122-128), which breaks facet's own NULL-is-not-neutral rule.
 - **Vocabulary discovery** clusters caption embeddings with HDBSCAN (min_cluster_size 30) and names clusters by TF-IDF. It writes a side proposal file, never the live config (models/moment_discovery.py:55-166). It is worth revisiting once caption embeddings exist. This is not the culling use of HDBSCAN that the 2026-11-01 plan rejected.
-- **Competitor lessons:** local processing no longer differentiates; per-subject verdicts are expected; trust has converged on "advisory, never destructive". One small bird-culling entrant groups bursts into scenes, ranks by sharpness and moves rejects instead of deleting them; its name also contains "Kestrel", which is a naming overlap only (research-competitors-2026-08.md:229, 259-268).
+- **Competitor lessons:** local processing no longer differentiates; per-subject verdicts are expected; trust has converged on "advisory, never destructive". One small bird-culling entrant groups bursts into scenes, ranks by sharpness and moves rejects instead of deleting them; its name overlaps with one of ours, nothing more (research-competitors-2026-08.md:229, 259-268).
 - **Skipped for wildlife:** OCR (easyocr then tesseract, min_confidence 0.4) and the colour and form facets (36-bin hue mode, Matsuda harmony).

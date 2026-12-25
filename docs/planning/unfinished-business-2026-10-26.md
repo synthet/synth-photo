@@ -20,7 +20,7 @@ The complete records are in the [issue and epic register](../reports/unfinished-
 
 | Record | Count | Meaning |
 |---|---:|---|
-| Open GitHub issues | 225 | 181 pipeline, 42 gallery, 1 model, 1 skills; hub/mobile/UI/Kestrel returned zero |
+| Open GitHub issues | 225 | 181 pipeline, 42 gallery, 1 model, 1 skills; hub/mobile/UI/Private App returned zero |
 | Epics or issues with formal sub-issues | 22 | Existing tracker records; theme groups below are not newly created epics |
 | Open PRs | 3 | Pipeline #679 and #591; skills draft #4 |
 | Explicit source/documentation markers | 315 | 311 unchecked documentation items, 2 potential implementation comments and 2 explanatory template comments |
@@ -83,10 +83,10 @@ Use the [pipeline AF plan](https://github.com/synthet/image-scoring-pipeline/blo
 |---|---|---|
 | Research AF helper geometry | Pipeline `scripts/research/bird_crop/af_metadata.py`; #322/#325 | Camera-grid centre semantics, eight orientations, crop/active-area offsets and rendition identity are fixture-backed; invalid geometry abstains. |
 | Preserve missing-coordinate state and focus-result provenance | Pipeline plan step 3; coordinate contract first | Research JSONL distinguishes point/area/none/unavailable, missing focus result and parse failure. Audit gallery consumers before any stored-contract change. |
-| AF/head/eye overlays and matched native crops | Pipeline/gallery/Kestrel, each through its own contracts | Independent landmarks align within predeclared tolerance; missing evidence is explicit; stale source/transform caches invalidate; review flags and selections remain intact. |
+| AF/head/eye overlays and matched native crops | Pipeline/gallery/Private App, each through its own contracts | Independent landmarks align within predeclared tolerance; missing evidence is explicit; stale source/transform caches invalidate; review flags and selections remain intact. |
 | Eye/head versus AF-target measurements | Model/pipeline | Separate anatomical and camera-target identities; pinned provider/run, weight and rendition identities, same-scale noise estimates and sufficient pixels. |
 | High-ISO robustness and shadow ranking | #325/#423/#645; independent labels and calibrated geometry | Compare pixels-only, metadata-only diagnostic and combined variants on grouped holdout data; report coverage, false rejects, uncertainty, noise strata and abstentions. |
-| Current Kestrel contract reconciliation | Kestrel; dated architecture report is an older baseline | Reconcile current code/spec authority before adding adapters; verify actual bird-eye applicability and natural-image/GPU behavior instead of inferring it from mammal/fallback fixtures. No new Kestrel issue was filed. |
+| Current Private App contract reconciliation | Private App; dated architecture report is an older baseline | Reconcile current code/spec authority before adding adapters; verify actual bird-eye applicability and natural-image/GPU behavior instead of inferring it from mammal/fallback fixtures. No new Private App issue was filed. |
 
 The eleven-frame blur/noise experiment already exists. Repeat it only to answer a new frozen question; neither a constant camera focus result nor AF proximity establishes eye sharpness or redundancy.
 
@@ -153,7 +153,7 @@ These are porcelain-status entry counts at collection start; an untracked direct
 | Model | `docs/dinov3-cookbook` / `95036b33` | 202 | Separate agent/scaffold and documentation edits from heuristic behavior and new evaluation/training-safety tests; targeted tests and model/data provenance are required for the relevant group. |
 | UI | `main` / `cf4c1c59` | 9 | Review design/constitution/workflow and shared-helper changes independently of the already-present package version/pin. |
 | Skills | `feat/dedupe-keeper-guard` / `bea51636` | 1 | Deliver the updated library closeout document only after the currently reported data/replay results are reconciled. |
-| Kestrel | `slice-2-app` / `34aaade5` | 1 | Remaining entry is a transcript export, not proof of unfinished runtime code. The actual remote is `synthet/krestel`; correct the manifest description in a separately scoped metadata change. |
+| Private App | `slice-2-app` / `34aaade5` | 1 | Remaining entry is a transcript export, not proof of unfinished runtime code. The actual remote is a private repository; correct the manifest description in a separately scoped metadata change. |
 
 The pipeline and model branch snapshots have no configured upstream. That fact alone does not prove their commits are unpushed. The other snapshots matched their locally recorded upstream refs; this is not a guarantee that remote state cannot have advanced.
 
@@ -192,7 +192,7 @@ gh pr list --repo synthet/image-scoring-pipeline --state open --json number,titl
 git -C ../image-scoring-gallery status --short --branch
 ```
 
-Repeat issue/PR queries for every repository listed in the snapshot, including the verified `synthet/krestel` remote. Confirm result limits, closed-state changes, formal hierarchy and board coverage before replacing the inventory. Source markers require the same documented scan exclusions and working-file identity bindings.
+Repeat issue/PR queries for every repository listed in the snapshot, including the one verified private remote. Confirm result limits, closed-state changes, formal hierarchy and board coverage before replacing the inventory. Source markers require the same documented scan exclusions and working-file identity bindings.
 
 Suggested next execution handoff:
 

@@ -17,10 +17,8 @@ D:\Projects\image-scoring              # hub (meta)
 D:\Projects\synth-photo-gallery
 D:\Projects\image-scoring-mobile
 D:\Projects\image-scoring-model
-D:\Projects\synth-photo-lab
 D:\Projects\image-scoring-ui
 D:\Projects\image-scoring-pipeline
-D:\Projects\kestrel                   # local instrument (no GitHub remote)
 ```
 
 Canonical paths are also in [`repos.manifest.json`](../repos.manifest.json) (`path` per repo). On another machine, update those paths or rely on sibling `dir` + `layout.parentDir`.

@@ -83,26 +83,6 @@
       "role": "library",
       "product": "@synthet/synth-photo-design",
       "description": "Shared design tokens and CSS/TS artifacts for backend SPA and gallery."
-    },
-    {
-      "id": "skills",
-      "dir": "synth-photo-lab",
-      "path": "D:\\Projects\\synth-photo-lab",
-      "github": "synthet/synth-photo-lab",
-      "clone": {
-        "https": "https://github.com/synthet/synth-photo-lab.git",
-        "ssh": "git@github.com:synthet/synth-photo-lab.git"
-      },
-      "role": "prompts",
-      "description": "Photo evaluation / carousel prompts; optional MCP to backend scores."
-    },
-    {
-      "id": "kestrel",
-      "dir": "kestrel",
-      "path": "D:\\Projects\\kestrel",
-      "role": "instrument",
-      "product": "Kestrel",
-      "description": "Local wildlife burst-culling workbench: Python scorer and desktop review. No GitHub remote."
     }
   ],
   "infrastructure": [

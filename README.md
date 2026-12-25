@@ -12,8 +12,6 @@ Umbrella hub for the **Synth Photo** ecosystem: sibling git repos cloned under o
 | **synth-photo-labeler** | [synthet/synth-photo-labeler](https://github.com/synthet/synth-photo-labeler) | Mobile Labeler — Expo / React Native offline-first human labeling app |
 | **synth-photo-vision** | [synthet/synth-photo-vision](https://github.com/synthet/synth-photo-vision) | `eye-quality` — eye pose / focus scoring |
 | **synth-photo-design** | [synthet/synth-photo-design](https://github.com/synthet/synth-photo-design) | `@synthet/synth-photo-design` tokens |
-| **synth-photo-lab** | private | Editorial / carousel prompts + optional DB MCP |
-| **kestrel** | local only | Kestrel — wildlife burst culling (Python scorer and desktop review) |
 
 Machine-readable list: [`repos.manifest.json`](repos.manifest.json). Architecture notes: [`docs/ECOSYSTEM.md`](docs/ECOSYSTEM.md).
 

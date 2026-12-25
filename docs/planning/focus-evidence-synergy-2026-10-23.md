@@ -1,9 +1,9 @@
 ---
 type: Plan
 title: Focus evidence synergy and enhancements
-description: Proposed staged integration of Nikon AF evidence, localized quality, Kestrel review and conservative culling.
+description: Proposed staged integration of Nikon AF evidence, localized quality, Private App review and conservative culling.
 resource: planning/focus-evidence-synergy-2026-10-23.md
-tags: [image-scoring, nikon, focus, kestrel, architecture, evaluation]
+tags: [image-scoring, nikon, focus, architecture, evaluation]
 timestamp: 2026-10-24T03:00:00Z
 okf_version: 0.1
 ---
@@ -16,7 +16,7 @@ interpret changes. Technical ranking, duplicate suppression and editorial select
 under different policies. This is a proposal, not implemented behavior or permission to activate a policy.
 
 This expands the user's Nikon focus triage note using the actual `DSC_0056.NEF`–`DSC_0066.NEF` files,
-the two supplied screenshots, the current sibling checkouts and the [Kestrel review](../reports/architecture-review-2026-10-23/kestrel-as-built.md).
+the two supplied screenshots, the current sibling checkouts and the private review of Private App.
 The [campaign report](../reports/architecture-review-2026-10-23/INDEX.md) separates retained fixes from experiments and gaps.
 The original Downloads note and photographs remain unchanged.
 
@@ -37,7 +37,7 @@ The original Downloads note and photographs remain unchanged.
    authoritative for the review workflow, while temporal feature eligibility is checked independently.
 5. Exposure changes across groups: f/8 to f/6.3, ISO and shutter differences. Noise and processing can
    change gradient measurements. Compare matched pixel preparation and report these covariates.
-6. Kestrel currently estimates bird eye detail from the subject's strongest gradients. Its loaded pose
+6. Private App currently estimates bird eye detail from the subject's strongest gradients. Its loaded pose
    adapter targets mammal eyes. An AF-to-eye feature needs a verified bird eye location, not this estimate.
 
 ExifTool's public [Nikon decoder](https://raw.githubusercontent.com/exiftool/exiftool/master/lib/Image/ExifTool/Nikon.pm)
@@ -58,7 +58,7 @@ flowchart TD
   V --> R
   T --> E[Versioned evidence record]
   R --> E
-  E --> I[Kestrel inspection and comparison]
+  E --> I[Private App inspection and comparison]
   E --> Q[Technical ranking policy]
   E --> D[Physical pair comparison and keeper policy]
   E --> C[Editorial suitability and coverage]
@@ -70,10 +70,10 @@ flowchart TD
 | Pipeline | Batched metadata adapter, decode/rendition identity, selected-region ownership, evidence persistence | AF evidence is a distinct source; it does not replace the user's selected subject |
 | Eye model | Anatomical localization, local measurements, separate visibility and confidence | AF-target detail is not relabeled as eye quality; generic or mammal landmarks do not certify bird eyes |
 | Skills | Pair evidence, physical-equivalence checks, local dominance, representative coverage, editorial explanations | AF proximity never proves two frames redundant; editorial fit stays separate |
-| Kestrel | Local inspection, synchronized comparison, explicit missing-evidence display, stored-evidence reweighting | Preserve manual flags, overrides, pins and burst locks |
+| Private App | Local inspection, synchronized comparison, explicit missing-evidence display, stored-evidence reweighting | Preserve manual flags, overrides, pins and burst locks |
 | Hub and LLM Wiki | Integration contract, experiment freezes, source-bound findings and decisions | Candidate knowledge is visibly distinguished from reviewed requirements |
 
-This plan proposes future functionality. Kestrel runtime and approved specifications remain unchanged.
+This plan proposes future functionality. Private App runtime and approved specifications remain unchanged.
 
 ## Proposed evidence contract
 
@@ -137,11 +137,11 @@ blind labels exist. AF state alone must not trigger automatic rejection or dupli
 
 | Stage | Concrete deliverable and owner | Acceptance evidence | Decision at this review |
 |---|---|---|---|
-| 0 — Contract and geometry | Pipeline metadata adapter proposal; Kestrel requirements; versioned coordinate/rendition fixtures | All 8 EXIF orientations; active-area vs RAW/preview grids; crop modes; partial AF tags; version mismatch; namespace collisions; finite-value boundaries; source hashes unchanged | Proceed with specification and tests; Z8 v0400 observed, Z6 II layout not certified |
+| 0 — Contract and geometry | Pipeline metadata adapter proposal; Private App requirements; versioned coordinate/rendition fixtures | All 8 EXIF orientations; active-area vs RAW/preview grids; crop modes; partial AF tags; version mismatch; namespace collisions; finite-value boundaries; source hashes unchanged | Proceed with specification and tests; Z8 v0400 observed, Z6 II layout not certified |
 | 1 — Inspection | AF rectangle/center and separately identified eye/head overlays; side-by-side native crops; reasons and unavailable states | Independently marked landmarks align on real NEFs within a predeclared annotation tolerance; overlays and caches invalidate on source/transform changes; no review flags or scores change | Highest-value first implementation after each repo's contract gate |
 | 2 — Local evidence | Eye-model/provider crop evidence plus AF-target detail; cheap overview followed by selective higher-resolution decode | Frozen full-frame/selected-region ablation; noise/texture/visibility subgroups; decoded-pixel identity; latency, peak memory and coverage denominators | Pilot required; bird eye applicability is a blocker for AF-to-eye claims |
 | 3 — Shadow ranking | Consumer-specific versioned policy with baseline, pixels-only, metadata-only diagnostic and combined variants | Capture-group/folder-separated human-blind evaluation; paired grouped uncertainty; unchanged protections; reasons for abstention; reproducible settings replay | No production adoption from current evidence |
-| 4 — Conservative culling | Skills physical-equivalence uncertainty and local keeper dominance; Kestrel review suggestion only | Every suppression has a direct retained keeper; protected frames and rare-view coverage retained; order independence; stale-artifact rejection; dry-run/apply/revert parity | AF used as context or abstention cue; no equivalence shortcut |
+| 4 — Conservative culling | Skills physical-equivalence uncertainty and local keeper dominance; Private App review suggestion only | Every suppression has a direct retained keeper; protected frames and rare-view coverage retained; order independence; stale-artifact rejection; dry-run/apply/revert parity | AF used as context or abstention cue; no equivalence shortcut |
 | 5 — Consolidation | Canonical docs, evidence-bound wiki candidates and adoption/rejection receipts | Exact source/weight/input hashes, policy versions, labels and test results; unknown checks remain visible | Promote knowledge through normal review; rollout remains a separate gated task |
 
 Acceptance tolerances, acceptable quality tradeoffs and policy coefficients must be frozen before the
@@ -158,7 +158,7 @@ supported camera/version before making compatibility claims. Do not acquire or e
 Freeze capture-group/folder splits before annotation. Gather human judgments on matched image/crop
 views without AF overlays first; record any later metadata-informed judgments separately. Preserve
 human labels, judge-derived labels, historical approvals and synthetic fixtures as distinct sources.
-Neither Kestrel's lead nor a historical pipeline rank is ground truth. Obtain dataset permission and
+Neither Private App's lead nor a historical pipeline rank is ground truth. Obtain dataset permission and
 valid annotations before training; this plan does not authorize training from screenshots or inferred labels.
 
 For ranking report pairwise preference/keeper regret and the fraction with valid eye evidence; for culling

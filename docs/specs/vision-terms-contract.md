@@ -18,14 +18,14 @@ one of these terms, it means the definition here. Where a repository differs, th
 
 | Term | Meaning | Owner | Current values |
 |---|---|---|---|
-| **Burst** | Frames separated only by small capture-time gaps; a time grouping, independent of content | Kestrel (`kestrel-py/src/kestrel/bursts.py`) | `DEFAULT_GAP_MS = 500`, allowed 250–3000 ms |
+| **Burst** | Frames separated only by small capture-time gaps; a time grouping, independent of content | Private App (`private-app/bursts.py`) | `DEFAULT_GAP_MS = 500`, allowed 250–3000 ms |
 | **Stack** | A pipeline grouping by visual similarity, optionally bounded by a time window; may span several bursts | pipeline (`modules/clustering.py`, `modules/sub_clustering.py`) | `clustering.default_time_gap` defaults to 120 s; distance threshold `clustering.default_threshold` |
 | **Same moment** | A measured pair showing the same pose and scene within pose tolerances; a pair relation, not a time window | skills keep-one (`scripts/neardupe_study/experiments/keepone.py`, `docs/keep-one.md`) | tolerances as defined in keep-one; no time gap |
 | **Keeper** | The frame retained for a same-moment cluster; every removal has a direct replacement edge to a retained keeper | skills keep-one | protected frames always stay |
 | **Soft-cull** | A reversible removal flag; a hard delete is a separate step with the owner's explicit go-ahead | skills `docs/neardupe-softcull-flag.md`; executor in pipeline `scripts/neardupe_maintenance/` | review window per the flag spec |
 
 Do not use "burst" for a stack or for a same-moment cluster. If a statement depends on the grouping,
-name it: "Kestrel burst", "pipeline stack" or "keep-one cluster".
+name it: "Private App burst", "pipeline stack" or "keep-one cluster".
 
 ## Sharpness
 
@@ -39,7 +39,7 @@ resolution on the subject box with a context ring.
 | pipeline | canonical (above) | owner |
 | skills | vendored, pinned copy (`scripts/neardupe_study/library/sharpness.py`) | aligned; drift check in skills#30 |
 | model | plain Laplacian variance / 500 on eye crops | **differs**; model#8 |
-| Kestrel | gradient detail score; noise scored as a separate penalty | **differs**: noise is not subtracted from detail |
+| Private App | gradient detail score; noise scored as a separate penalty | **differs**: noise is not subtracted from detail |
 
 Plain Laplacian variance must not be used as a quality signal: sensor noise can raise it by
 orders of magnitude on a defocused region.
@@ -54,7 +54,7 @@ image, as stored in pipeline `image_regions`.
 | pipeline `image_regions` / `images.bird_bbox` (normalised reads) | normalised `[x1, y1, x2, y2]` | — |
 | pipeline `focus_quality.analyze(box=...)` | pixel `(x1, y1, x2, y2)` in the analysed image | divide by that image's width and height |
 | model detector (`bird_detector.py`) | normalised `[x, y, w, h]`, oriented image space | `x2 = x + w`, `y2 = y + h` |
-| Kestrel | normalised `(x0, y0, x1, y1)` | same as canonical |
+| Private App | normalised `(x0, y0, x1, y1)` | same as canonical |
 | gallery | reads pipeline normalised boxes | — |
 
 Pixel boxes are only valid for the exact image they were measured on. A pixel box from a downscaled

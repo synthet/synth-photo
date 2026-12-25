@@ -10,7 +10,7 @@ All notable changes to the image-scoring hub are recorded here. The format follo
 
 - The hub icon in `assets/` is now a camera aperture instead of the V.
 - The workspace file and the Cursor MCP example label the engine folder `synth-photo-engine` (was `image-scoring-pipeline`). Update a local `.cursor/mcp.json` copied from the example.
-- The workspace file, `repos.manifest.json` and `docs/LAYOUT.md` use the folder name `synth-photo-lab` (was `image-scoring-skills`).
+- The workspace file, `repos.manifest.json` and `docs/LAYOUT.md` list public repositories only.
 - The workspace file and `repos.manifest.json` use the new folder names `synth-photo-design` (was `image-scoring-ui`) and `synth-agent-framework` (was `synthet-code-framework`); so does `scripts/framework-adopt.ps1`.
 - The project Codex config no longer defines `llmwiki-ro-core` and `jev-rw-systemone`. Both come from `~/.codex/config.toml`, because a project entry with its own `command` stops Codex when the user entry has a `url`. It also no longer sets `JEV_MODEL` for this project.
 
@@ -32,7 +32,7 @@ All notable changes to the image-scoring hub are recorded here. The format follo
 
 ### Added
 
-- Kestrel registered as a local sibling in the manifest, README and workspace.
+- A local sibling registered in the manifest, README and workspace.
 - `llmwiki-ro-core` MCP server for Codex; explicit transport types in `.mcp.json`.
 - Shared library skills, a skill-local harness runtime, and the generated framework command
   aliases, with their Cursor and Codex copies; Antigravity agent and rule copies under `.agents/`.

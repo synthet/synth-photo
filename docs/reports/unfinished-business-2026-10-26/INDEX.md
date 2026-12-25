@@ -19,7 +19,7 @@ Later execution: [PR #591](https://github.com/synthet/image-scoring-pipeline/pul
 
 Snapshot contains **225 open issues** across eight repositories. An open issue is a tracker record, not proof its original defect still reproduces. Titles and statuses are preserved as retrieved; stale claims require reproduction before implementation.
 
-Collection used paginated GitHub CLI queries with a 2,000-issue limit per repository; no repository reached that limit. All 319 board items were received. Closed issue #695 and merged PR #696 were reconciled during collection. The Kestrel checkout now uses synthet/krestel; the manifest description saying it has no remote is stale.
+Collection used paginated GitHub CLI queries with a 2,000-issue limit per repository; no repository reached that limit. All 319 board items were received. Closed issue #695 and merged PR #696 were reconciled during collection. The Private App checkout now has a private remote; the manifest description saying it has no remote is stale.
 
 ## Formal epics and child relationships
 
@@ -307,7 +307,7 @@ No open GitHub issues were returned. This does not certify that all local or pla
 |---|---|---|---|---|---|
 | [#5 — feat: automate library RAW duplicate analysis with validated local policies](https://github.com/synthet/image-scoring-skills/issues/5) | unspecified | Not on board | None | synthet | None recorded |
 
-## kestrel — 0 open issues
+## Private App — 0 open issues
 
 No open GitHub issues were returned. This does not certify that all local or planned work is complete.
 

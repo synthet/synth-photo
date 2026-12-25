@@ -22,7 +22,7 @@ The three sibling HEADs advanced. The integrity check found 60 changed baseline 
 | image-scoring-pipeline | `321d3a15f5ebf5f2de62cc212eb087eccf548f2e` | `3b1000c1c487825bef8c71ca40d9dcae5ae72978` |
 | image-scoring-skills | `98e8246250af3e06a344e351f2f00f3f6d6c33df` | `08d23a8b4b306bd01c72119b4967759b782b0727` |
 
-The Kestrel files selected for runtime review retain their source hashes. Three instruction/documentation entries changed or were removed; they are reported by snapshot index in the integrity receipt. These changes were preserved.
+The Private App files selected for runtime review retain their source hashes. Three instruction/documentation entries changed or were removed; they are reported by snapshot index in the integrity receipt. These changes were preserved.
 
 ## Verification on resumed checkouts
 
@@ -32,7 +32,7 @@ The Kestrel files selected for runtime review retain their source hashes. Three 
 | Skills cleanup/library/workflow | 46 passed | `evidence/targeted-tests-resume.json` |
 | Pipeline registry/normalization/rendition/selection/species | 72 passed | `evidence/pipeline-tests-resume.json` |
 | Focused product Ruff | Passed | `evidence/product-lint.json` |
-| Kestrel focused CPU subset on reviewed sources | 86 passed, 1 skipped | `evidence/kestrel-tests-native.json` |
+| Private App focused CPU subset on reviewed sources | 86 passed, 1 skipped | Kept privately |
 | Isolated PostgreSQL concurrency on frozen pipeline | 3 passed | `evidence/postgres-concurrency.json` |
 | Wiki | 14 candidate claims; validation 0 errors; rendering completed | [Consolidation](knowledge-consolidation.md) |
 

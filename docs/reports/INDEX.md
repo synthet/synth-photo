@@ -18,7 +18,6 @@ okf_version: 0.1
 - [Nikon AF validation and completed container verification](focus-af-validation-2026-10-24/INDEX.md) — current build/decoder and focused Z8 test receipts.
 - [Model, pipeline, and skills synergy — 2026-10-23](model-pipeline-skills-synergy-2026-10-23.md) — findings, evidence boundaries, and shared knowledge-base location.
 - [Sibling architecture review and enhancement campaign](architecture-review-2026-10-23/INDEX.md) — newer source baseline, as-built specifications, regression fixes, experiment receipts and coverage gaps.
-- [Kestrel architecture and focus integration](architecture-review-2026-10-23/kestrel-as-built.md) — local evidence, model applicability, review boundaries and focused test results.
 - [Focus evidence synergy plan](../planning/focus-evidence-synergy-2026-10-23.md) — Nikon geometry, native crops, burst-aware evaluation and staged enhancements.
 - [Resumed-checkout verification and handoff](architecture-review-2026-10-23/verification-and-handoff.md) — fresh checks, revision drift and remaining work.
 - [Campaign knowledge consolidation](architecture-review-2026-10-23/knowledge-consolidation.md) — three canonical sources, fourteen candidate claims and integrity receipts.
