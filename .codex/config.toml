@@ -10,19 +10,6 @@ max_depth = 1
 [mcp_servers.openaiDeveloperDocs]
 url = "https://developers.openai.com/mcp"
 
-# TypeSafe Jev — secrets in D:/Projects/jev-mcp/.env (JEV_ENV_FILE); paid API per tool call.
-[mcp_servers.jev-rw-systemone]
-command = "uv"
-args = ["run", "--project", "D:/Projects/jev-mcp", "python", "D:/Projects/jev-mcp/scripts/run_jev_mcp.py"]
-
-[mcp_servers.jev-rw-systemone.env]
-JEV_ENV_FILE = "D:/Projects/jev-mcp/.env"
-JEV_MODEL = "jev-1.13.0"
-
-[mcp_servers."llmwiki-ro-core"]
-command = "uv"
-args = ["run", "--project", "D:/Projects/synthet-llm-wiki", "python", "D:/Projects/synthet-llm-wiki/scripts/run_llmwiki_mcp.py"]
-
 # Pipeline search/resolve/execute entry point (synth-photo-engine docs/technical/VEXLUM_MCP.md).
 # Build first: cd synth-photo-engine/mcp-server && npm ci && npm run build.
 # execute can run pipeline actions; destructive ones also need VEXLUM_ALLOW_ELEVATED=1 in an env table here.
